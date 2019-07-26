@@ -28,7 +28,7 @@ It seems to cover the singlebyte and multibyte encodings, although the structure
 * https://github.com/web-platform-tests/wpt/pull/14498 (ruby-align, waiting for review)
 * https://github.com/web-platform-tests/wpt/pull/14581 (ruby-merge, waiting for review)
 
-See also https://github.com/web-platform-tests/wpt/tree/master/css/vendor-imports/mozilla/mozilla-central-reftests/ruby for more ruby tests.
+See also https://github.com/web-platform-tests/wpt/tree/master/css/vendor-imports/mozilla/mozilla-central-reftests/ruby for more ruby tests in WPT.
 
 ### [wpt/css/css-syntax/](https://github.com/web-platform-tests/wpt/tree/master/css/css-syntax)
 
