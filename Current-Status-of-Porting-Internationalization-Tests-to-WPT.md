@@ -108,7 +108,7 @@ Pull request(s):
 
 #### [text-orientation](https://github.com/w3c/i18n-tests/tree/gh-pages/css-writing-modes/text-orientation)
 
-https://w3c-test.org/css/css-writing-modes/
+Similar tests exist: https://w3c-test.org/css/css-writing-modes/
 
 #### [text-combine-upright](https://github.com/w3c/i18n-tests/tree/gh-pages/css-writing-modes/text-combine-upright)
 
