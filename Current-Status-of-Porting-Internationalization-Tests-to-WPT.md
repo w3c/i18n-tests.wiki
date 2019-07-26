@@ -6,7 +6,10 @@ These are exploratory tests: https://w3c.github.io/i18n-tests/results/custom-cou
 
 ### [wpt/html/](https://github.com/web-platform-tests/wpt/tree/master/html)
 
-Internationalization tests: https://github.com/w3c/i18n-tests/tree/gh-pages/html
+Internationalization tests:
+
+* https://www.w3.org/International/tests/#html5-devt
+  * https://github.com/w3c/i18n-tests/tree/gh-pages/html
 
 ### [wpt/encoding/](https://github.com/web-platform-tests/wpt/tree/master/encoding)
 
