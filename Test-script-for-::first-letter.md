@@ -1,6 +1,6 @@
 # Tamil
 
-http://w3c.github.io/i18n-tests/css-text/exploratory/exp-first-letter-000
+http://w3c.github.io/i18n-tests/css-text/interactive/int-first-letter-000
 
 
 [1] First-letter selection will include combining characters attached to a consonant, and the styling will correctly render prescript and double-sided vowel-signs.
