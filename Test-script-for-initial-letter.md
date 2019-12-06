@@ -1,6 +1,6 @@
 # Tamil
 
-http://w3c.github.io/i18n-tests/css-text/interactive/int-initial-letter-000
+http://w3c.github.io/i18n-tests/css-text/interactive/int-initial-letters-000
 
 I suggest selecting a value of 2 for initial-letter to run all these tests.
 
