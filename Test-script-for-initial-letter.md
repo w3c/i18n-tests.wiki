@@ -2,7 +2,7 @@
 
 http://w3c.github.io/i18n-tests/css-text/interactive/int-initial-letters-000
 
-தனது சொந்த நாடு உட்பட ஏதேனும் நாட்டை விட்டுச் செல்லவும் தத்தமது நாட்டுக்குத் திரும்பவும் ஒவ்வொருவருக்கும் உரிமையுண்டு.
+
 
 [1] Letters that have descenders will be accommodated by adding drop space.
 ---
