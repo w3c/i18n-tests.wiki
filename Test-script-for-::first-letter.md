@@ -19,10 +19,11 @@ Saf ok
 
 [2] Conjuncts will be kept together
 ---
-prepend with 
-ஸ்ரீநகர்
+prepend the long text above with the following, and delete each in turn 
+
+ஸ்ரீநகர் 
 ஶ்ரீநகர்
-ஷா  maybe no words start with this, actually
+க்ஷ (maybe no words start with this, actually)
  
 
 [3] What should happen with aytam?
