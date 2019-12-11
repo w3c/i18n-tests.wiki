@@ -1,4 +1,4 @@
-http://w3c.github.io/i18n-tests/css-text/line-breaking/exp-generic-line-break-000.html
+http://w3c.github.io/i18n-tests/css-text/interactive/int-line-break-000.html
 
 
 # Tamil
