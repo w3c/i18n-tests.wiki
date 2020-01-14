@@ -1,60 +1,59 @@
+# Test location
+
 http://w3c.github.io/i18n-tests/css-text/interactive/int-line-break-000.html
 
 
-# Tamil
+# Test scripts, by language
+
+## Tamil
 
 
-[1] line-break:anywhere should break before U+0BC8: TAMIL VOWEL SIGN AI, not before the U+0BB1: TAMIL LETTER RRA that begins the consonant cluster. It should wrap the vowel-sign together with the preceding consonant.
----
-யாவற்றையும்
+### [1] line-break:anywhere should break before றை U+0BC8: TAMIL VOWEL SIGN AI, not before the ற U+0BB1: TAMIL LETTER RRA that begins the consonant cluster. It should wrap the vowel-sign together with the preceding consonant.
 
-FF ok
+Copy the following text and paste it several times into the test input box, with spaces separating. Set `line-break` to `anywhere`, then reduce the width of the box to wrap successive characters to the next line.
 
-Saf ok
+யாவற்றையும் 
 
-Ch anywhere not supported
+* Firefox/72.0: ok
+* Safari/605.1.15: ok
+* Chrome/79.0.3945.117: `anywhere` not supported
 
-[2] same but with word-break: break-all
----
-FF ok
+### [2] same but with word-break: break-all
 
-Saf weird:
-
-Ch weird: 
+* Firefox/72.0: ok
+* Safari/605.1.15: weird:
+* Chrome/79.0.3945.117: weird: 
 
 weird = breaks word between யாவ and ற்றையும் only
 
  
-[3] line-break:anywhere should not break shri or ksha conjuncts
----
+### [3] line-break:anywhere should not break shri or ksha conjuncts
+
 ரிக்ஷா  ஸ்ரீநகர்
 
-FF ok for shri and for ksha, but ksha: in ரிக்ஷா leaves க் on previous line, still shaped for half a conjunct
-
-Ch (break-all) wraps ஸ்ரீந as a single unit and ரிக்ஷா as a unit
-
-Saf ok for shri in HTML, but leaves ஸ் behind in textarea; for ksha, in textarea leaves க் behind, in HTML initially moves whole word to next line, then puts ரி back at end of line as you decrease the window width.
+* Firefox/72.0: ok for shri and for ksha, but ksha: in ரிக்ஷா leaves க் on previous line, still shaped for half a conjunct
+* Chrome/79.0.3945.117: (break-all) wraps ஸ்ரீந as a single unit and ரிக்ஷா as a unit
+* Safari/605.1.15: ok for shri in HTML, but leaves ஸ் behind in textarea; for ksha, in textarea leaves க் behind, in HTML initially moves whole word to next line, then puts ரி back at end of line as you decrease the window width.
 
 
-[4] A line should not start with any of the following punctuation characters:
----
-இஇஇஇஇ,இ.இ:இ;இ।இ॥இ)இ]இ}இ>இ+இ*இ/இ=இ_இ|இ~இ%
+### [4] A line should not start with any of the following punctuation characters:
 
-FF ok
+Set line-break and word-break to normal, then use the following text and reduce the box widths to check that the punctuation marks do not appear at the start of the 2nd line. 
 
-Ch ok
+இஇஇஇஇ, இ. இ: இ; இ। இ॥ இ) இ] இ} இ> இ+ இ* இ/ இ= இ_ இ| இ~ இ%
 
-Saf ok
+* Firefox/72.0: ok
+* Chrome/79.0.3945.117: ok
+* Safari/605.1.15: ok
 
-[5] A line should not start with a danda character even if it is separated from the previous word by a space
----
+
+### [5] A line should not start with a danda character even if it is separated from the previous word by a space
+
 இஇஇஇஇஇஇஇ இ । இ ॥
 
-FF fail
-
-Ch fail
-
-Saf fail
+* Firefox/72.0: fail
+* Chrome/79.0.3945.117: fail
+* Safari/605.1.15: fail
 
 
 
