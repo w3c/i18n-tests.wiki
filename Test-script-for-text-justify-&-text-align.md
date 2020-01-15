@@ -4,6 +4,24 @@ http://w3c.github.io/i18n-tests/css-text/interactive/int-text-justify-000.html
 
 ## Test scripts, by language
 
+### Japanese
+
+
+#### [1] When only kanji/kana characters are present, `text-align-last: justify` will add equal spacing between all characters on the last line.
+
+Add the text below. Set `text-align-last` to `justify`, and adjust the box width so that the last line doesn't fill the box.
+
+すべての人間は生まれながらにして自由でありかつ尊厳と権利とについて平等である
+
+* Firefox/72.0 ok, but only if the language of the text is set to Japanese.
+* Safari/605.1.15: ok, regardless of the language set.
+* Chrome/79.0.3945.117 `text-align-last` not supported.
+
+
+
+
+
+
 ### Tamil
 
 
