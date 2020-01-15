@@ -5,6 +5,26 @@ http://w3c.github.io/i18n-tests/css-text/interactive/int-line-break-000.html
 
 # Test scripts, by language
 
+
+## Arabic
+
+### [1] line-break:anywhere should not split a lam-alif ligature (لا).
+
+Copy the following text into the test input box. Set `line-break` to `anywhere`, then reduce the width of the box to wrap  characters in the last 4 words, one-by-one to the next line .
+
+اختبار اختبار اختبار الأول الآن الإعلام لاعب
+
+* Firefox/72.0: Depends on the font. No split for Al Bayan or Noto Naskh Arabic, but splits for Scheherazade & Amiri.
+* Safari/605.1.15: ok
+* Chrome/79.0.3945.117: `anywhere` not supported
+
+
+
+
+
+
+
+
 ## Tamil
 
 
