@@ -50,7 +50,7 @@ Copy the following text and paste it several times into the test input box, with
 * Safari/605.1.15: ok
 * Chrome/79.0.3945.117: `anywhere` not supported
 
-### [2] same but with word-break: break-all
+#### [2] same but with word-break: break-all
 
 * Firefox/72.0: ok
 * Safari/605.1.15: weird:
