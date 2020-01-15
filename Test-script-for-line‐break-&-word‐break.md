@@ -90,6 +90,21 @@ Copy the following text into the test input box. Set `line-break` to `auto`, the
 
 
 
+### Javanese (in Javanese script)
+
+#### [1] Text should wrap to the next line at the line end.
+
+Copy the following text into the test input box. Set `line-break` to `auto`, then reduce the width of the box to wrap  text to the next line.
+
+꧋ꦱꦧꦼꦤ꧀ꦲꦸꦮꦺꦴꦁꦏꦭꦲꦶꦫꦏꦺꦏꦤ꧀ꦛꦶꦩꦂꦢꦶꦏꦭꦤ꧀ꦢꦂꦧꦺꦩꦂꦠꦧꦠ꧀ꦭꦤ꧀ꦲꦏ꧀ꦲꦏ꧀ꦏꦁꦥꦝ꧉
+
+* Firefox/72.0: HTML fails: the text doesn't wrap at all.  In the textarea, the text wraps on orthographic syllable boundaries.
+* Safari/605.1.15: HTML fails. In textarea it wraps sequences of characters, sometimes orthographic syllables, sometimes longer sequences, sometimes it does the latter then pulls back some characters from the 2nd line as the width continues to shrink.
+* Chrome/79.0.3945.117: Same as Firefox.
+
+
+
+
 
 ### Tamil
 
@@ -140,6 +155,8 @@ Set line-break and word-break to normal, then use the following text and reduce 
 * Firefox/72.0: fail
 * Chrome/79.0.3945.117: fail
 * Safari/605.1.15: fail
+
+
 
 
 
