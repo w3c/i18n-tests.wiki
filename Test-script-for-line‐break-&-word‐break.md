@@ -6,6 +6,21 @@ http://w3c.github.io/i18n-tests/css-text/interactive/int-line-break-000.html
 ## Test scripts, by language
 
 
+### Amharic
+
+#### [1] Words separated by the Ethiopic word separator wrap to the next line as units, taking the word separator with them.
+
+Copy the following text into the test input box. Set `line-break` to `auto`, then reduce the width of the box to wrap  words, one-by-one to the next line.
+
+እያንዳንዱ፡ሰው፡ከማንኛውም፡አገር፡ሆነ፡ከራሱ፡
+
+* Firefox/72.0: ok
+* Safari/605.1.15: ok
+* Chrome/79.0.3945.117: ok
+
+
+
+
 ### Arabic
 
 #### [1] Embedded Latin phrases are wrapped in reverse order of words.
