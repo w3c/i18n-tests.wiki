@@ -77,6 +77,17 @@ Copy the following text into the test input box. Set `line-break` to `anywhere`,
 * Safari/605.1.15: splits क्ति and क्षा, but works for the other syllables
 
 
+#### [3] A line should not start with a danda character even if it is separated from the previous word by a space
+
+Copy the following text into the test input box. Set `line-break` to `auto`, then reduce the width of the box and attempt to wrap the danda alone to the next line.
+
+परीक्षा परीक्षा परीक्षा परीक्षा परीक्षा । और ॥
+
+* Firefox/72.0: fail
+* Chrome/79.0.3945.117: fail
+* Safari/605.1.15: fail
+
+
 
 
 
