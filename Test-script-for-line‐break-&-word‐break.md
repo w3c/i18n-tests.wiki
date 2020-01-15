@@ -171,4 +171,20 @@ Set line-break and word-break to normal, then use the following text and reduce 
 
 
 
+### Tibetan
+
+#### [1] Text breaks onto the next line after a tsek character. A tsek never appears at the beginning of a line alone.
+
+Copy the following text into the test input box. Set `line-break` to `auto`, then reduce the width of the box to wrap  text to the next line.
+
+སྐྱེ་བོ་རེ་རེར་རང་ཡུལ་ཐེ་བས་ཡུལ་ལུང་གང་འདྲ་ཞིག་ནས་ཕྱིར་ཐོན་བྱེད་པའམ
+
+* Firefox/72.0: ok
+* Safari/605.1.15: ok
+* Chrome/79.0.3945.117: ok
+
+
+
+
+
 
