@@ -8,7 +8,7 @@ http://w3c.github.io/i18n-tests/css-text/interactive/int-line-break-000.html
 
 ### Amharic
 
-#### [1] Words separated by the Ethiopic word separator wrap to the next line as units, taking the word separator with them.
+#### [1] Words separated by the Ethiopic word separator wrap to the next line as units, taking the word separator with them. The word separator does not wrap to the beginning of a line.
 
 Copy the following text into the test input box. Set `line-break` to `auto`, then reduce the width of the box to wrap  words, one-by-one to the next line.
 
