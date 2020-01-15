@@ -52,6 +52,34 @@ Copy the following text into the test input box. Set `line-break` to `anywhere`,
 
 
 
+### Hindi
+
+#### [1] When `line-break` is set to `anywhere`, spacing vowel-signs are not wrapped separately from their base character, including prescript signs.
+
+Copy the following text into the test input box. Set `line-break` to `anywhere`, then reduce the width of the box to wrap  letters, one-by-one to the next line.
+
+परीक्षा परीक्षा परीक्षा परीक्षा परीक्षा तौर किसी आनो का
+
+* Firefox/72.0: ok
+* Safari/605.1.15: ok
+* Chrome/79.0.3945.117: ok
+
+
+
+#### [2] line-break:anywhere should not break conjuncts
+
+Copy the following text into the test input box. Set `line-break` to `anywhere`, then reduce the width of the box to wrap  letters in the last 3 words, one-by-one to the next line.
+
+परीक्षा परीक्षा परीक्षा परीक्षा प्रत्येक व्यक्ति
+
+* Firefox/72.0: fails, except for क्ति (which has a prescript vowel)
+* Chrome/79.0.3945.117:  `anywhere` not supported
+* Safari/605.1.15: splits क्ति and क्षा, but works for the other syllables
+
+
+
+
+
 ### Tamil
 
 
