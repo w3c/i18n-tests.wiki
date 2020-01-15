@@ -8,7 +8,20 @@ http://w3c.github.io/i18n-tests/css-text/interactive/int-line-break-000.html
 
 ## Arabic
 
-### [1] line-break:anywhere should not split a lam-alif ligature (لا).
+### [1] Embedded Latin phrases are wrapped in reverse order of words.
+
+Copy the following text into the test input box. Set `line-break` to `auto`, then reduce the width of the box to wrap  words, one-by-one to the next line. _Design_ should wrap before _Web_.
+
+اختبار اختبار اختبار  Web design تصميم مواقع
+
+* Firefox/72.0: ok
+* Safari/605.1.15: ok
+* Chrome/79.0.3945.117: ok
+
+
+
+
+### [2] line-break:anywhere should not split a lam-alif ligature (لا).
 
 Copy the following text into the test input box. Set `line-break` to `anywhere`, then reduce the width of the box to wrap  characters in the last 4 words, one-by-one to the next line .
 
@@ -17,7 +30,6 @@ Copy the following text into the test input box. Set `line-break` to `anywhere`,
 * Firefox/72.0: Depends on the font. No split for Al Bayan or Noto Naskh Arabic, but splits for Scheherazade & Amiri.
 * Safari/605.1.15: ok
 * Chrome/79.0.3945.117: `anywhere` not supported
-
 
 
 
