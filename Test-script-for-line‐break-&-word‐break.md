@@ -104,6 +104,18 @@ Copy the following text into the test input box. Set `line-break` to `auto`, the
 
 
 
+#### [2] Text should wrap to the next line at ZWSP.
+
+Copy the following text into the test input box. Set `line-break` to `auto`, then reduce the width of the box to wrap  text to the next line.
+
+꧋ꦱ​ꦧꦼ​ꦤ꧀ꦲꦸ​ꦮꦺꦴꦁ​ꦏ​ꦭ​ꦲꦶ​ꦫ​ꦏꦺ​ꦏ​ꦤ꧀ꦛꦶ​ꦩꦂ​ꦢꦶ​ꦏ​ꦭ​ꦤ꧀ꦢꦂ​ꦧꦺ​ꦩꦂ​ꦠ​ꦧ​ꦠ꧀ꦭ​ꦤ꧀ꦲ​ꦏ꧀ꦲ​ꦏ꧀ꦏꦁ​ꦥ​ꦝ꧉
+
+* Firefox/72.0: ok
+* Safari/605.1.15: ok
+* Chrome/79.0.3945.117: ok
+
+
+
 
 
 ### Tamil
