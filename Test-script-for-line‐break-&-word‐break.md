@@ -1,14 +1,14 @@
-# Test location
+## Test location
 
 http://w3c.github.io/i18n-tests/css-text/interactive/int-line-break-000.html
 
 
-# Test scripts, by language
+## Test scripts, by language
 
 
-## Arabic
+### Arabic
 
-### [1] Embedded Latin phrases are wrapped in reverse order of words.
+#### [1] Embedded Latin phrases are wrapped in reverse order of words.
 
 Copy the following text into the test input box. Set `line-break` to `auto`, then reduce the width of the box to wrap  words, one-by-one to the next line. _Design_ should wrap before _Web_.
 
@@ -21,7 +21,7 @@ Copy the following text into the test input box. Set `line-break` to `auto`, the
 
 
 
-### [2] line-break:anywhere should not split a lam-alif ligature (لا).
+#### [2] line-break:anywhere should not split a lam-alif ligature (لا).
 
 Copy the following text into the test input box. Set `line-break` to `anywhere`, then reduce the width of the box to wrap  characters in the last 4 words, one-by-one to the next line .
 
@@ -37,10 +37,10 @@ Copy the following text into the test input box. Set `line-break` to `anywhere`,
 
 
 
-## Tamil
+### Tamil
 
 
-### [1] line-break:anywhere should break before றை U+0BC8: TAMIL VOWEL SIGN AI, not before the ற U+0BB1: TAMIL LETTER RRA that begins the consonant cluster. It should wrap the vowel-sign together with the preceding consonant.
+#### [1] line-break:anywhere should break before றை U+0BC8: TAMIL VOWEL SIGN AI, not before the ற U+0BB1: TAMIL LETTER RRA that begins the consonant cluster. It should wrap the vowel-sign together with the preceding consonant.
 
 Copy the following text and paste it several times into the test input box, with spaces separating. Set `line-break` to `anywhere`, then reduce the width of the box to wrap successive characters to the next line.
 
@@ -59,7 +59,7 @@ Copy the following text and paste it several times into the test input box, with
 weird = breaks word between யாவ and ற்றையும் only
 
  
-### [3] line-break:anywhere should not break shri or ksha conjuncts
+#### [3] line-break:anywhere should not break shri or ksha conjuncts
 
 ரிக்ஷா  ஸ்ரீநகர்
 
@@ -68,7 +68,7 @@ weird = breaks word between யாவ and ற்றையும் only
 * Safari/605.1.15: ok for shri in HTML, but leaves ஸ் behind in textarea; for ksha, in textarea leaves க் behind, in HTML initially moves whole word to next line, then puts ரி back at end of line as you decrease the window width.
 
 
-### [4] A line should not start with any of the following punctuation characters:
+#### [4] A line should not start with any of the following punctuation characters:
 
 Set line-break and word-break to normal, then use the following text and reduce the box widths to check that the punctuation marks do not appear at the start of the 2nd line. 
 
@@ -79,7 +79,7 @@ Set line-break and word-break to normal, then use the following text and reduce 
 * Safari/605.1.15: ok
 
 
-### [5] A line should not start with a danda character even if it is separated from the previous word by a space
+#### [5] A line should not start with a danda character even if it is separated from the previous word by a space
 
 இஇஇஇஇஇஇஇ இ । இ ॥
 
