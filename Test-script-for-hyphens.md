@@ -1,13 +1,13 @@
-# Test location
+## Test location
 
 https://w3c.github.io/i18n-tests/css-text/interactive/int-hyphens-000.html
 
 
-# Test scripts, by language
+## Test scripts, by language
 
-## Tamil
+### Tamil
 
-### [1] hyphens:auto will produce hyphenation for Tamil words.
+#### [1] hyphens:auto will produce hyphenation for Tamil words.
 
 Use the following text, then adjust the window size.
 Test at various widths, but also test at a width smaller that words will fit.
