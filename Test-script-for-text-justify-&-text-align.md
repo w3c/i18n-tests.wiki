@@ -7,7 +7,7 @@ http://w3c.github.io/i18n-tests/css-text/interactive/int-text-justify-000.html
 ### Tamil
 
 
-#### [1] By default, with text-align set to justify, the browser will justify the text in HTML and in a textarea
+#### [1] With just `text-align:justify` set, the browser will justify the text in HTML and in a textarea.
 
 Add the text below, and adjust the box width.
 
@@ -46,5 +46,20 @@ Check that வொ **is** separated, but that ரு and க் do **not** break 
 
 * Firefox/72.0, Chrome/79.0.3945.117, Safari/605.1.15: no intercharacter spacing [see 2], so this test is redundant
 
+
+
+
+### Tibetan
+
+
+#### [1] With just `text-align:justify` set, the browser will justify the text in HTML and in a textarea.
+
+Add the text below, and adjust the box width.
+
+རྒྱལ་ཁབ་ཐམས་ཅད་ཀྱི་དོན་དུ་ཡོངས་ཁྱབ་གསལ་བསྒྲགས་འགྲོ་བ་མིའི་ཐོབ་ཐང་འདི་དག་ཀུན་གྱི་མིག་དཔེ་ལྟ་བུར་ཡོངས་སུ་འགྲུབ་པར་བྱེད་པའི་མཐའ་དོན་སྙིང་པོ་ནི་སྐྱེ་བོ་རེ་རེ་དང༌།
+
+* Firefox/72.0 fail. 
+* Safari/605.1.15: fail
+* Chrome/79.0.3945.117 fail
 
 
