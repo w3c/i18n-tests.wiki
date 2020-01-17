@@ -2,6 +2,8 @@
 
 ## Amharic
 
+### Default line-breaking
+
 #### ■ Words separated by the Ethiopic word separator wrap to the next line as units, taking the word separator with them. The word separator does not wrap to the beginning of a line.
 
 http://w3c.github.io/i18n-tests/css-text/interactive/int-line-break-000.html
@@ -18,6 +20,7 @@ Copy the following text into the test input box. Set `line-break` to `auto`, the
 
 ## Arabic
 
+### Default line-breaking
 #### ■ Embedded Latin phrases are wrapped in reverse order of words.
 
 http://w3c.github.io/i18n-tests/css-text/interactive/int-line-break-000.html
@@ -31,6 +34,8 @@ Copy the following text into the test input box. Set `line-break` to `auto`, the
 
 
 
+
+### Break anywhere
 
 #### ■ line-break:anywhere should not split a lam-alif ligature (لا).
 
@@ -50,6 +55,27 @@ Copy the following text into the test input box. Set `line-break` to `anywhere`,
 
 
 ## Hindi
+
+
+
+
+### Default line-breaking
+
+#### ■ A line should not start with a danda character even if it is separated from the previous word by a space
+
+http://w3c.github.io/i18n-tests/css-text/interactive/int-line-break-000.html
+Copy the following text into the test input box. Set `line-break` to `auto`, then reduce the width of the box and attempt to wrap the danda alone to the next line.
+
+परीक्षा परीक्षा परीक्षा परीक्षा परीक्षा । और ॥
+
+* Firefox/72.0: fail
+* Chrome/79.0.3945.117: fail
+* Safari/605.1.15: fail
+
+
+
+
+### Break anywhere
 
 #### ■ When `line-break` is set to `anywhere`, spacing vowel-signs are not wrapped separately from their base character, including prescript signs.
 
@@ -76,21 +102,11 @@ Copy the following text into the test input box. Set `line-break` to `anywhere`,
 * Safari/605.1.15: splits क्ति and क्षा, but works for the other syllables
 
 
-#### ■ A line should not start with a danda character even if it is separated from the previous word by a space
-
-http://w3c.github.io/i18n-tests/css-text/interactive/int-line-break-000.html
-Copy the following text into the test input box. Set `line-break` to `auto`, then reduce the width of the box and attempt to wrap the danda alone to the next line.
-
-परीक्षा परीक्षा परीक्षा परीक्षा परीक्षा । और ॥
-
-* Firefox/72.0: fail
-* Chrome/79.0.3945.117: fail
-* Safari/605.1.15: fail
-
-
 
 
 ## Javanese (in Javanese script)
+
+### Default line-breaking
 
 #### ■ Text should wrap to the next line at the line end.
 
@@ -121,6 +137,37 @@ Copy the following text into the test input box. Set `line-break` to `auto`, the
 
 
 ## Tamil
+
+
+### Default line-breaking
+
+#### ■ A line should not start with any of the following punctuation characters:
+
+http://w3c.github.io/i18n-tests/css-text/interactive/int-line-break-000.html
+Set line-break and word-break to normal, then use the following text and reduce the box widths to check that the punctuation marks do not appear at the start of the 2nd line. 
+
+இஇஇஇஇ, இ. இ: இ; இ। இ॥ இ) இ] இ} இ> இ+ இ* இ/ இ= இ_ இ| இ~ இ%
+
+* Firefox/72.0: ok
+* Chrome/79.0.3945.117: ok
+* Safari/605.1.15: ok
+
+
+#### ■ A line should not start with a danda character even if it is separated from the previous word by a space
+
+http://w3c.github.io/i18n-tests/css-text/interactive/int-line-break-000.html
+
+இஇஇஇஇஇஇஇ இ । இ ॥
+
+* Firefox/72.0: fail
+* Chrome/79.0.3945.117: fail
+* Safari/605.1.15: fail
+
+
+
+
+
+### Break anywhere
 
 
 #### ■ line-break:anywhere should break before றை U+0BC8: TAMIL VOWEL SIGN AI, not before the ற U+0BB1: TAMIL LETTER RRA that begins the consonant cluster. It should wrap the vowel-sign together with the preceding consonant.
@@ -154,32 +201,15 @@ http://w3c.github.io/i18n-tests/css-text/interactive/int-line-break-000.html
 * Safari/605.1.15: ok for shri in HTML, but leaves ஸ் behind in textarea; for ksha, in textarea leaves க் behind, in HTML initially moves whole word to next line, then puts ரி back at end of line as you decrease the window width.
 
 
-#### ■ A line should not start with any of the following punctuation characters:
-
-http://w3c.github.io/i18n-tests/css-text/interactive/int-line-break-000.html
-Set line-break and word-break to normal, then use the following text and reduce the box widths to check that the punctuation marks do not appear at the start of the 2nd line. 
-
-இஇஇஇஇ, இ. இ: இ; இ। இ॥ இ) இ] இ} இ> இ+ இ* இ/ இ= இ_ இ| இ~ இ%
-
-* Firefox/72.0: ok
-* Chrome/79.0.3945.117: ok
-* Safari/605.1.15: ok
-
-
-#### ■ A line should not start with a danda character even if it is separated from the previous word by a space
-
-http://w3c.github.io/i18n-tests/css-text/interactive/int-line-break-000.html
-
-இஇஇஇஇஇஇஇ இ । இ ॥
-
-* Firefox/72.0: fail
-* Chrome/79.0.3945.117: fail
-* Safari/605.1.15: fail
 
 
 
 
 ## Tibetan
+
+
+### Default line-breaking
+
 
 #### ■ Text breaks onto the next line after a tsek character. A tsek never appears at the beginning of a line alone.
 
