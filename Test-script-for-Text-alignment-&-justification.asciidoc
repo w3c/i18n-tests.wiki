@@ -3,6 +3,8 @@
 ## Japanese
 
 
+### Justification
+
 #### ■ When only kanji/kana characters are present, `text-align-last: justify` will add equal spacing between all characters on the last line.
 
 http://w3c.github.io/i18n-tests/css-text/interactive/int-text-justify-000.html
@@ -85,7 +87,7 @@ Add the text below, and adjust the box width to check for justification.
 * Safari/605.1.15: fail
 * Chrome/79.0.3945.117 fail
 
-#### ■ With just `text-align:justify` set, the browser will justify Tibetan text with embedded ASCII spaces.
+#### ■ With just `text-align:justify` set, the browser will justify Tibetan text with embedded ASCII spaces by stretching the spaces.
 
 http://w3c.github.io/i18n-tests/css-text/interactive/int-text-justify-000.html
 Add the text below, and adjust the box width.
@@ -97,7 +99,7 @@ Add the text below, and adjust the box width.
 * Chrome/79.0.3945.117 fail
 
 
-#### ■ With just `text-align:justify` set, the browser will justify Tibetan text with embedded _no-break_ spaces.
+#### ■ With just `text-align:justify` set, the browser will justify Tibetan text with embedded _no-break_ spaces by stretching the spaces.
 
 http://w3c.github.io/i18n-tests/css-text/interactive/int-text-justify-000.html
 Add the text below, and adjust the box width.
