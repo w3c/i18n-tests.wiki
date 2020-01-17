@@ -72,15 +72,39 @@ Check that வொ **is** separated, but that ரு and க் do **not** break 
 
 ## Tibetan
 
+### Justification
 
-#### ■ With just `text-align:justify` set, the browser will justify the text in HTML and in a textarea.
+#### ■ With just `text-align:justify` set, the browser will justify Tibetan text with no spaces.
 
 http://w3c.github.io/i18n-tests/css-text/interactive/int-text-justify-000.html
-Add the text below, and adjust the box width.
+Add the text below, and adjust the box width to check for justification.
 
 རྒྱལ་ཁབ་ཐམས་ཅད་ཀྱི་དོན་དུ་ཡོངས་ཁྱབ་གསལ་བསྒྲགས་འགྲོ་བ་མིའི་ཐོབ་ཐང་འདི་དག་ཀུན་གྱི་མིག་དཔེ་ལྟ་བུར་ཡོངས་སུ་འགྲུབ་པར་བྱེད་པའི་མཐའ་དོན་སྙིང་པོ་ནི་སྐྱེ་བོ་རེ་རེ་དང༌།
 
 * Firefox/72.0 fail. 
+* Safari/605.1.15: fail
+* Chrome/79.0.3945.117 fail
+
+#### ■ With just `text-align:justify` set, the browser will justify Tibetan text with embedded ASCII spaces.
+
+http://w3c.github.io/i18n-tests/css-text/interactive/int-text-justify-000.html
+Add the text below, and adjust the box width.
+
+རྒྱལ་ཁབ་ཐམས་ཅད་ཀྱི་དོན་ དུ་ཡོངས་ཁྱབ་གསལ་ བསྒྲགས་འགྲོ་བ་མིའི་ཐོབ་ཐང་ འདི་དག་ཀུན་གྱི་མིག་དཔེ་ལྟ་བུར་ ཡོངས་སུ་འགྲུབ་པར་བྱེད་པའི་མཐའ་དོན་སྙིང་པོ་ནི་སྐྱེ་བོ་རེ་རེ་དང༌།
+
+* Firefox/72.0 The line with spaces is justified by stretching the space. 
+* Safari/605.1.15: fail
+* Chrome/79.0.3945.117 fail
+
+
+#### ■ With just `text-align:justify` set, the browser will justify Tibetan text with embedded _no-break_ spaces.
+
+http://w3c.github.io/i18n-tests/css-text/interactive/int-text-justify-000.html
+Add the text below, and adjust the box width.
+
+རྒྱལ་ཁབ་ཐམས་ཅད་ཀྱི་དོན་&nbsp;དུ་ཡོངས་ཁྱབ་གསལ་&nbsp;བསྒྲགས་འགྲོ་བ་མིའི་ཐོབ་ཐང་&nbsp;འདི་དག་ཀུན་གྱི་མིག་དཔེ་ལྟ་བུར་&nbsp;ཡོངས་སུ་འགྲུབ་པར་བྱེད་པའི་མཐའ་དོན་སྙིང་པོ་ནི་སྐྱེ་བོ་རེ་རེ་དང༌།
+
+* Firefox/72.0 The line with spaces is justified by stretching the space. 
 * Safari/605.1.15: fail
 * Chrome/79.0.3945.117 fail
 
