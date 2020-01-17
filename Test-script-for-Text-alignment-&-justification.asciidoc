@@ -1,5 +1,88 @@
 :toc:
 
+## General
+
+
+### Justification
+
+#### ■ `text-align: justify` will stretch/reduce the spacing between words to fully-justify the text.
+
+http://w3c.github.io/i18n-tests/css-text/interactive/int-text-justify-000.html
+Add the text below. Set `text-align` to `justify`, and adjust the box width to check for justification.
+
+Unlike the general Western approach, the size of the main text block in Japanese pages (called the hanmen) is traditionally established by counting character cells, and margin space is then defined by the remaining space.
+
+* Firefox/72.0 yes
+* Safari/605.1.15: ok
+* Chrome/79.0.3945.117 ok
+
+
+### Alignment
+
+#### ■ `text-align: end` will align the text with the right edge.
+
+http://w3c.github.io/i18n-tests/css-text/interactive/int-text-justify-000.html
+Add the text below. Set `text-align` to `end`.
+
+Unlike the general Western approach, the size of the main text block in Japanese pages (called the hanmen) is traditionally established by counting character cells, and margin space is then defined by the remaining space.
+
+* Firefox/72.0 yes
+* Safari/605.1.15: ok
+* Chrome/79.0.3945.117 ok
+
+
+
+
+## Arabic
+
+
+### Justification
+
+#### ■ `text-align: justify` will stretch/reduce the spacing between words to fully-justify the text.
+
+http://w3c.github.io/i18n-tests/css-text/interactive/int-text-justify-000.html
+Add the text below. Set `text-align` to `justify`, and adjust the box width to check for justification.
+
+يولد جميع الناس أحرارًا متساوين في الكرامة والحقوق. وقد وهبوا عقلاً وضميرًا وعليهم أن يعامل بعضهم بعضًا بروح الإخاء.
+
+* Firefox/72.0 yes
+* Safari/605.1.15: ok
+* Chrome/79.0.3945.117 ok
+
+
+
+#### ■ `text-align: justify` will also stretch/reduce the baseline inside words to fully-justify the text.
+
+http://w3c.github.io/i18n-tests/css-text/interactive/int-text-justify-000.html
+Add the text below. Set `text-align` to `justify`, and adjust the box width to check for justification.
+
+يولد جميع الناس أحرارًا متساوين في الكرامة والحقوق. وقد وهبوا عقلاً وضميرًا وعليهم أن يعامل بعضهم بعضًا بروح الإخاء.
+
+* Firefox/72.0 no
+* Safari/605.1.15 no
+* Chrome/79.0.3945.117 no
+
+
+
+### Alignment
+
+#### ■ `text-align: end` will align the text with the _left_ edge.
+
+http://w3c.github.io/i18n-tests/css-text/interactive/int-text-justify-000.html
+Add the text below. Set `text-align` to `end`.
+
+يولد جميع الناس أحرارًا متساوين في الكرامة والحقوق. وقد وهبوا عقلاً وضميرًا وعليهم أن يعامل بعضهم بعضًا بروح الإخاء.
+
+* Firefox/72.0 yes
+* Safari/605.1.15: ok
+* Chrome/79.0.3945.117 ok
+
+
+
+
+
+
+
 ## Japanese
 
 
