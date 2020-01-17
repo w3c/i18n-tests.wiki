@@ -16,7 +16,7 @@ Copy the following text into the test input box. Set `line-break` to `auto`, the
 
 
 
-### Arabic
+## Arabic
 
 #### ■ Embedded Latin phrases are wrapped in reverse order of words.
 
@@ -49,7 +49,7 @@ Copy the following text into the test input box. Set `line-break` to `anywhere`,
 
 
 
-### Hindi
+## Hindi
 
 #### ■ When `line-break` is set to `anywhere`, spacing vowel-signs are not wrapped separately from their base character, including prescript signs.
 
@@ -90,7 +90,7 @@ Copy the following text into the test input box. Set `line-break` to `auto`, the
 
 
 
-### Javanese (in Javanese script)
+## Javanese (in Javanese script)
 
 #### ■ Text should wrap to the next line at the line end.
 
@@ -120,7 +120,7 @@ Copy the following text into the test input box. Set `line-break` to `auto`, the
 
 
 
-### Tamil
+## Tamil
 
 
 #### ■ line-break:anywhere should break before றை U+0BC8: TAMIL VOWEL SIGN AI, not before the ற U+0BB1: TAMIL LETTER RRA that begins the consonant cluster. It should wrap the vowel-sign together with the preceding consonant.
@@ -179,7 +179,7 @@ http://w3c.github.io/i18n-tests/css-text/interactive/int-line-break-000.html
 
 
 
-### Tibetan
+## Tibetan
 
 #### ■ Text breaks onto the next line after a tsek character. A tsek never appears at the beginning of a line alone.
 
