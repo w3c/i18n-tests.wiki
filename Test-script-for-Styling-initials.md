@@ -1,5 +1,6 @@
 ## Tamil
 
+### ::first-letter selection
 
 #### [1] ::first-letter will select grapheme clusters (ie. base + combining characters) as a basic unit, including prescript and double-sided vowel-signs.
 
@@ -54,5 +55,18 @@ Copy each of the following lines to the test, one by one. Test passes if the pun
 * Firefox/72.0 ok
 
 
+### initial-letter styling
+
+
+#### [1] Letters that have descenders will be accommodated by adding drop space.
+<a target="_blank" href="http://w3c.github.io/i18n-tests/css-text/interactive/int-initial-letters-000">Use this test.</a>
+Add the following text, and delete leading syllables one by one.
+
+இஒஐஔ தஜஹ ஞழ தனது சொந்த நாடு உட்பட ஏதேனும் நாட்டை விட்டுச் செல்லவும் தத்தமது நாட்டுக்குத் திரும்பவும் ஒவ்வொருவருக்கும் உரிமையுண்டு.
+
+#### [2] The alphabetic baseline will match the baseline of the paragraph text on the line specified for initial size.
+Use the following text, and delete leading syllables one by one.
+
+சொந்த நாடு உட்பட ஏதேனும் நாட்டை விட்டுச் செல்லவும் தத்தமது நாட்டுக்குத் திரும்பவும் ஒவ்வொருவருக்கும் உரிமையுண்டு.
 
 
