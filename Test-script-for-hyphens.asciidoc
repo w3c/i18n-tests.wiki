@@ -5,7 +5,7 @@
 #### ■ `hyphens:auto` will produce hyphenation for Tamil words.
 
 https://w3c.github.io/i18n-tests/css-text/interactive/int-hyphens-000.html
-Add the following text, set the language, then adjust the window size.
+Add the following text, set the language, set `hyphens` to `auto`, then adjust the window size.
 Test at various widths, but also test at a width smaller that words will fit.
 Test passes if you can produce hyphenation.
 
