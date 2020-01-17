@@ -1,0 +1,30 @@
+:toc:
+
+
+## Japanese
+
+■ `writing-mode:vertical-rl` will vertically orient text on the right of the container, with lines running to left.
+
+http://w3c.github.io/i18n-tests/css-text/interactive/int-vertical-text-000.html Add the text below. Set `writing-mode` to 'vertical-rl`. Test passes if the text is right-aligned, with lines running to the left. Letters should be upright.
+
+第１条 すべての人間は、生まれながらにして自由であり、かつ、尊厳と権利とについて平等である。
+
+* Firefox/72.0 yes
+* Safari/605.1.15: ok
+* Chrome/79.0.3945.117 ok
+
+
+
+
+## Mongolian
+
+■ `writing-mode:vertical-lr` will vertically orient text on the left of the container, with lines running to right.
+
+http://w3c.github.io/i18n-tests/css-text/interactive/int-vertical-text-000.html Add the text below. Set `writing-mode` to 'vertical-lr`. Test passes if the text is left-aligned, with lines running to the right. Letters should be upright, and joined.
+
+ᠳᠡᠯᠡᠬᠡᠢ ᠢᠢ ᠪᠦᠷᠬᠦᠭᠰᠡᠨ ᠲᠣᠣᠷ ᠢ ᠵᠢᠩᠬ᠋ᠨᠢ ᠳᠠᠶᠠᠩ ᠳᠡᠯᠡᠬᠡᠢ ᠶᠢᠨ ᠰᠦᠯᠵᠢᠶ᠎ᠡ ᠪᠣᠯᠭᠠᠶ᠎ᠠ
+
+* Firefox/72.0 yes
+* Safari/605.1.15: ok
+* Chrome/79.0.3945.117 ok
+
