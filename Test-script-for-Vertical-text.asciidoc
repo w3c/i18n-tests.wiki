@@ -32,6 +32,35 @@ Add the text below. Set `writing-mode` to 'vertical-rl`. Set `text-combine-uprig
 * Chrome/79.0.3945.117 yes
 
 
+#### ■ `text-combine-upright:digits` set on a parent element will make up to 2 digits run horizontally in vertical text, without special markup, but not longer numbers.
+
+http://w3c.github.io/i18n-tests/exploratory/vertical_text/int-vertical-text.html 
+Add the text below. Set `writing-mode` to 'vertical-rl`. Set `text-combine-upright` to `digits` (no number after).
+12 and 5 should be horizontal, but not 2016 or 234.
+
+W3C会議は2016年12月5日です。234日目です。
+
+* Firefox/72.0 no
+* Safari/605.1.15: no
+* Chrome/79.0.3945.117 no
+
+
+#### ■ `text-combine-upright:digits` followed by a number, set on a parent element, will make up to that number of digits run horizontally in vertical text, without special markup, but not longer ones.
+
+http://w3c.github.io/i18n-tests/exploratory/vertical_text/int-vertical-text.html 
+Add the text below. Set `writing-mode` to 'vertical-rl`. Set `text-combine-upright` to `digits` (no number after).
+With digits set to 2, 12 and 5 should be horizontal, but not 2016 or 234.
+Set to 3 makes 234, 12 and 5 horizontal, but not 2016.
+Set to 4 makes all horizontal. But none of these settings should affect 'W3C'.
+
+W3C会議は2016年12月5日です。234日目です。
+
+* Firefox/72.0 no
+* Safari/605.1.15: no
+* Chrome/79.0.3945.117 no
+
+
+
 
 
 ## Mongolian
