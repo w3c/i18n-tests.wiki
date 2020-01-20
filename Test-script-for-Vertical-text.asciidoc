@@ -61,6 +61,21 @@ W3C会議は2016年12月5日です。234日目です。
 
 
 
+### Upright orientation
+
+#### ■ `text-orientation:upright` will make Latin characters sit upright in vertical text.
+
+http://w3c.github.io/i18n-tests/exploratory/vertical_text/int-vertical-text.html 
+Add the text below. Set `writing-mode` to 'vertical-rl`. Set `text-orientation` to `upright`. 
+
+国际化活<span>Latin</span>动万维网联盟
+
+* Firefox/72.0 yes
+* Safari/605.1.15: no
+* Chrome/79.0.3945.117 yes
+
+
+
 
 
 ## Mongolian
