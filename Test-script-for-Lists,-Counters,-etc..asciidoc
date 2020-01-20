@@ -1,0 +1,52 @@
+:toc:
+
+## Vertical lists
+
+### Upright counters in vertical text
+
+#### ■ It is possible to style the ::marker pseudo-element.
+
+http://w3c.github.io/i18n-tests/exploratory/lists/int-lists-v.html
+Add the following text. Select `decimal` as the `list-style-type`. Set `color` to `red`.
+Test passes if the digit and the full stop are coloured red.
+
+<li>one</li><li>two</li><li>three</li>
+
+- Firefox/72.0 yes
+- Chrome/79.0.3945.117 no
+- Safari/605.1.15 yes
+
+
+#### ■ Applying `text-combine-upright` to the ::marker pseudo-element allows for upright decimal counters.
+
+http://w3c.github.io/i18n-tests/exploratory/lists/int-lists-v.html
+Add the following text. Set `writing-mode` to `vertical-rl`. Set `text-combine-upright` to `all`. Select `list-style-type` as `decimal`. 
+Test passes if the digit and the full stop are upright and side-by-side above the top of the line.
+
+<li>one</li><li>two</li><li>three</li>
+
+- Firefox/72.0 no
+- Chrome/79.0.3945.117 marker not stylable
+- Safari/605.1.15 no
+
+
+
+
+## Japanese
+
+### Standard counter-styles
+
+#### ■ The 4 hiragana & katakana alphabetic styles work.
+
+http://w3c.github.io/i18n-tests/exploratory/lists/int-lists-v.html
+Add the following text. Set `list-style-type` in turn to `hiragana`, `katakana`, `hiragana-iroha`, and `katakana-iroha`.
+Test passes if the correct counters are used, and if the suffix is the fullwidth comma.
+
+<li>one</li><li>two</li><li>three</li>
+
+* Firefox/72.0 yes
+* Safari/605.1.15 the counters are ok, but the suffix is a full stop
+* Chrome/79.0.3945.117 same as Safari 
+
+
+
