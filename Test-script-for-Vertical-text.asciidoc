@@ -45,7 +45,7 @@ W3C会議は2016年12月5日です。234日目です。
 * Chrome/79.0.3945.117 no
 
 
-#### ■ `text-combine-upright:digits` followed by a number, set on a parent element, will make up to that number of digits run horizontally in vertical text, without special markup, but not longer ones.
+#### ■ `text-combine-upright:digits` followed by a number from 2 to 4, set on a parent element, will make up to that number of digits run horizontally in vertical text, without special markup, but not longer ones.
 
 http://w3c.github.io/i18n-tests/exploratory/vertical_text/int-vertical-text.html 
 Add the text below. Set `writing-mode` to 'vertical-rl`. Set `text-combine-upright` to `digits` (no number after).
