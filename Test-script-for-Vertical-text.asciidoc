@@ -35,7 +35,7 @@ Add the text below. Set `writing-mode` to 'vertical-rl`. Set `text-combine-uprig
 #### ■ `text-combine-upright:digits` set on a parent element will make up to 2 digits run horizontally in vertical text, without special markup, but not longer numbers.
 
 http://w3c.github.io/i18n-tests/exploratory/vertical_text/int-vertical-text.html 
-Add the text below. Set `writing-mode` to 'vertical-rl`. Set `text-combine-upright` to `digits` (no number after).
+Add the text below. Set `writing-mode` to 'vertical-rl`. Set `text-combine-upright` to `digits` followed by a number.
 12 and should be horizontal, but not W3C, 5, 2016 or 234.
 
 W3C会議は2016年12月5日です。234日目です。
