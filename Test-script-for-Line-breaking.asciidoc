@@ -6,7 +6,7 @@
 
 #### ■ Words separated by the Ethiopic word separator wrap to the next line as units, taking the word separator with them. The word separator does not wrap to the beginning of a line.
 
-http://w3c.github.io/i18n-tests/css-text/interactive/int-line-break-000.html
+http://w3c.github.io/i18n-tests/exploratory/line_breaking/int-line-break.html
 Copy the following text into the test input box. Set `line-break` to `auto`, then reduce the width of the box to wrap  words, one-by-one to the next line.
 
 እያንዳንዱ፡ሰው፡ከማንኛውም፡አገር፡ሆነ፡ከራሱ፡
@@ -23,7 +23,7 @@ Copy the following text into the test input box. Set `line-break` to `auto`, the
 ### Default line-breaking
 #### ■ Embedded Latin phrases are wrapped in reverse order of words.
 
-http://w3c.github.io/i18n-tests/css-text/interactive/int-line-break-000.html
+http://w3c.github.io/i18n-tests/exploratory/line_breaking/int-line-break.html
 Copy the following text into the test input box. Set `line-break` to `auto`, then reduce the width of the box to wrap  words, one-by-one to the next line. _Design_ should wrap before _Web_.
 
 اختبار اختبار اختبار  Web design تصميم مواقع
@@ -39,7 +39,7 @@ Copy the following text into the test input box. Set `line-break` to `auto`, the
 
 #### ■ line-break:anywhere should not split a lam-alif ligature (لا).
 
-http://w3c.github.io/i18n-tests/css-text/interactive/int-line-break-000.html
+http://w3c.github.io/i18n-tests/exploratory/line_breaking/int-line-break.html
 Copy the following text into the test input box. Set `line-break` to `anywhere`, then reduce the width of the box to wrap  characters in the last 4 words, one-by-one to the next line .
 
 اختبار اختبار اختبار الأول الآن الإعلام لاعب
@@ -63,7 +63,7 @@ Copy the following text into the test input box. Set `line-break` to `anywhere`,
 
 #### ■ A line should not start with a danda character even if it is separated from the previous word by a space
 
-http://w3c.github.io/i18n-tests/css-text/interactive/int-line-break-000.html
+http://w3c.github.io/i18n-tests/exploratory/line_breaking/int-line-break.html
 Copy the following text into the test input box. Set `line-break` to `auto`, then reduce the width of the box and attempt to wrap the danda alone to the next line.
 
 परीक्षा परीक्षा परीक्षा परीक्षा परीक्षा । और ॥
@@ -79,7 +79,7 @@ Copy the following text into the test input box. Set `line-break` to `auto`, the
 
 #### ■ When `line-break` is set to `anywhere`, spacing vowel-signs are not wrapped separately from their base character, including prescript signs.
 
-http://w3c.github.io/i18n-tests/css-text/interactive/int-line-break-000.html
+http://w3c.github.io/i18n-tests/exploratory/line_breaking/int-line-break.html
 Copy the following text into the test input box. Set `line-break` to `anywhere`, then reduce the width of the box to wrap  letters, one-by-one to the next line.
 
 परीक्षा परीक्षा परीक्षा परीक्षा परीक्षा तौर किसी आनो का
@@ -92,7 +92,7 @@ Copy the following text into the test input box. Set `line-break` to `anywhere`,
 
 #### ■ line-break:anywhere should not break conjuncts
 
-http://w3c.github.io/i18n-tests/css-text/interactive/int-line-break-000.html
+http://w3c.github.io/i18n-tests/exploratory/line_breaking/int-line-break.html
 Copy the following text into the test input box. Set `line-break` to `anywhere`, then reduce the width of the box to wrap  letters in the last 3 words, one-by-one to the next line.
 
 परीक्षा परीक्षा परीक्षा परीक्षा प्रत्येक व्यक्ति
@@ -110,7 +110,7 @@ Copy the following text into the test input box. Set `line-break` to `anywhere`,
 
 #### ■ Text should wrap to the next line at the line end.
 
-http://w3c.github.io/i18n-tests/css-text/interactive/int-line-break-000.html
+http://w3c.github.io/i18n-tests/exploratory/line_breaking/int-line-break.html
 Copy the following text into the test input box. Set `line-break` to `auto`, then reduce the width of the box to wrap  text to the next line.
 
 ꧋ꦱꦧꦼꦤ꧀ꦲꦸꦮꦺꦴꦁꦏꦭꦲꦶꦫꦏꦺꦏꦤ꧀ꦛꦶꦩꦂꦢꦶꦏꦭꦤ꧀ꦢꦂꦧꦺꦩꦂꦠꦧꦠ꧀ꦭꦤ꧀ꦲꦏ꧀ꦲꦏ꧀ꦏꦁꦥꦝ꧉
@@ -123,7 +123,7 @@ Copy the following text into the test input box. Set `line-break` to `auto`, the
 
 #### ■ Text should wrap to the next line at ZWSP.
 
-http://w3c.github.io/i18n-tests/css-text/interactive/int-line-break-000.html
+http://w3c.github.io/i18n-tests/exploratory/line_breaking/int-line-break.html
 Copy the following text into the test input box. Set `line-break` to `auto`, then reduce the width of the box to wrap  text to the next line.
 
 ꧋ꦱ​ꦧꦼ​ꦤ꧀ꦲꦸ​ꦮꦺꦴꦁ​ꦏ​ꦭ​ꦲꦶ​ꦫ​ꦏꦺ​ꦏ​ꦤ꧀ꦛꦶ​ꦩꦂ​ꦢꦶ​ꦏ​ꦭ​ꦤ꧀ꦢꦂ​ꦧꦺ​ꦩꦂ​ꦠ​ꦧ​ꦠ꧀ꦭ​ꦤ꧀ꦲ​ꦏ꧀ꦲ​ꦏ꧀ꦏꦁ​ꦥ​ꦝ꧉
@@ -143,7 +143,7 @@ Copy the following text into the test input box. Set `line-break` to `auto`, the
 
 #### ■ A line should not start with any of the following punctuation characters:
 
-http://w3c.github.io/i18n-tests/css-text/interactive/int-line-break-000.html
+http://w3c.github.io/i18n-tests/exploratory/line_breaking/int-line-break.html
 Set line-break and word-break to normal, then use the following text and reduce the box widths to check that the punctuation marks do not appear at the start of the 2nd line. 
 
 இஇஇஇஇ, இ. இ: இ; இ। இ॥ இ) இ] இ} இ> இ+ இ* இ/ இ= இ_ இ| இ~ இ%
@@ -172,7 +172,7 @@ http://w3c.github.io/i18n-tests/css-text/interactive/int-line-break-000.html
 
 #### ■ line-break:anywhere should break before றை U+0BC8: TAMIL VOWEL SIGN AI, not before the ற U+0BB1: TAMIL LETTER RRA that begins the consonant cluster. It should wrap the vowel-sign together with the preceding consonant.
 
-http://w3c.github.io/i18n-tests/css-text/interactive/int-line-break-000.html
+http://w3c.github.io/i18n-tests/exploratory/line_breaking/int-line-break.html
 Copy the following text and paste it several times into the test input box, with spaces separating. Set `line-break` to `anywhere`, then reduce the width of the box to wrap successive characters to the next line.
 
 யாவற்றையும் 
@@ -192,7 +192,7 @@ weird = breaks word between யாவ and ற்றையும் only
  
 #### ■ line-break:anywhere should not break shri or ksha conjuncts
 
-http://w3c.github.io/i18n-tests/css-text/interactive/int-line-break-000.html
+http://w3c.github.io/i18n-tests/exploratory/line_breaking/int-line-break.html
 
 ரிக்ஷா  ஸ்ரீநகர்
 
@@ -213,7 +213,7 @@ http://w3c.github.io/i18n-tests/css-text/interactive/int-line-break-000.html
 
 #### ■ Text breaks onto the next line after a tsek character. A tsek never appears at the beginning of a line alone.
 
-http://w3c.github.io/i18n-tests/css-text/interactive/int-line-break-000.html
+http://w3c.github.io/i18n-tests/exploratory/line_breaking/int-line-break.html
 Copy the following text into the test input box. Set `line-break` to `auto`, then reduce the width of the box to wrap  text to the next line.
 
 སྐྱེ་བོ་རེ་རེར་རང་ཡུལ་ཐེ་བས་ཡུལ་ལུང་གང་འདྲ་ཞིག་ནས་ཕྱིར་ཐོན་བྱེད་པའམ
