@@ -7,8 +7,9 @@
 
 #### ■ `text-align: justify` will stretch/reduce the spacing between words to fully-justify the text.
 
-https://w3c.github.io/i18n-tests/exploratory/justification/int-text-justify.html
-Add the text below. Set `text-align` to `justify`, and adjust the box width to check for justification.
+https://w3c.github.io/i18n-tests/exploratory/justification/int-text-justify?lang=en&fontSize=26&fontFamily=&width=441&textAlign=justify&textJustify=auto&textAlignLast=auto&text=Unlike%20the%20general%20Western%20approach%2C%20the%20size%20of%20the%20main%20text%20block%20in%20Japanese%20pages%20is%20traditionally%20established%20by%20counting%20character%20cells%2C%20and%20margin%20space%20is%20then%20defined%20by%20the%20remaining%20space[int-text-justify]
+Uses the text below. Settings: `text-align:justify`.
+Adjust the box width to check for justification.
 
 Unlike the general Western approach, the size of the main text block in Japanese pages (called the hanmen) is traditionally established by counting character cells, and margin space is then defined by the remaining space.
 
@@ -21,8 +22,8 @@ Unlike the general Western approach, the size of the main text block in Japanese
 
 #### ■ `text-align: end` will align the text with the right edge.
 
-https://w3c.github.io/i18n-tests/exploratory/justification/int-text-justify.html
-Add the text below. Set `text-align` to `end`.
+https://w3c.github.io/i18n-tests/exploratory/justification/int-text-justify?lang=en&fontSize=26&fontFamily=&width=441&textAlign=end&textJustify=auto&textAlignLast=auto&text=Unlike%20the%20general%20Western%20approach%2C%20the%20size%20of%20the%20main%20text%20block%20in%20Japanese%20pages%20is%20traditionally%20established%20by%20counting%20character%20cells%2C%20and%20margin%20space%20is%20then%20defined%20by%20the%20remaining%20space[int-text-justify]
+Use the text below. Settings: `text-align:end`.
 
 Unlike the general Western approach, the size of the main text block in Japanese pages (called the hanmen) is traditionally established by counting character cells, and margin space is then defined by the remaining space.
 
@@ -161,7 +162,7 @@ Check that வொ **is** separated, but that ரு and க் do **not** break 
 
 #### ■ With just `text-align:justify` set, the browser will justify Tibetan text with no spaces.
 
-https://w3c.github.io/i18n-tests/exploratory/justification/int-text-justify.html
+https://w3c.github.io/i18n-tests/exploratory/justification/int-text-justify?lang=bo&fontSize=40&fontFamily=&width=441&textAlign=justify&textJustify=auto&textAlignLast=auto&text=%E0%BD%A2%E0%BE%92%E0%BE%B1%E0%BD%A3%E0%BC%8B%E0%BD%81%E0%BD%96%E0%BC%8B%E0%BD%90%E0%BD%98%E0%BD%A6%E0%BC%8B%E0%BD%85%E0%BD%91%E0%BC%8B%E0%BD%80%E0%BE%B1%E0%BD%B2%E0%BC%8B%E0%BD%91%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%91%E0%BD%B4%E0%BC%8B%E0%BD%A1%E0%BD%BC%E0%BD%84%E0%BD%A6%E0%BC%8B%E0%BD%81%E0%BE%B1%E0%BD%96%E0%BC%8B%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%82%E0%BD%A6%E0%BC%8B%E0%BD%A0%E0%BD%82%E0%BE%B2%E0%BD%BC%E0%BC%8B%E0%BD%96%E0%BC%8B%E0%BD%98%E0%BD%B2%E0%BD%A0%E0%BD%B2%E0%BC%8B%E0%BD%90%E0%BD%BC%E0%BD%96%E0%BC%8B%E0%BD%90%E0%BD%84%E0%BC%8B%E0%BD%A0%E0%BD%91%E0%BD%B2%E0%BC%8B%E0%BD%91%E0%BD%82%E0%BC%8B%E0%BD%80%E0%BD%B4%E0%BD%93%E0%BC%8B%E0%BD%82%E0%BE%B1%E0%BD%B2%E0%BC%8B%E0%BD%98%E0%BD%B2%E0%BD%82%E0%BC%8B%E0%BD%91%E0%BD%94%E0%BD%BA%E0%BC%8B%E0%BD%A3%E0%BE%9F%E0%BC%8B%E0%BD%96%E0%BD%B4%E0%BD%A2%E0%BC%8B%E0%BD%A1%E0%BD%BC%E0%BD%84%E0%BD%A6%E0%BC%8B%E0%BD%A6%E0%BD%B4%E0%BC%8B%E0%BD%A0%E0%BD%82%E0%BE%B2%E0%BD%B4%E0%BD%96%E0%BC%8B%E0%BD%94%E0%BD%A2%E0%BC%8B%E0%BD%96%E0%BE%B1%E0%BD%BA%E0%BD%91%E0%BC%8B%E0%BD%94%E0%BD%A0%E0%BD%B2%E0%BC%8B%E0%BD%98%E0%BD%90%E0%BD%A0%E0%BC%8B%E0%BD%91%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%A6%E0%BE%99%E0%BD%B2%E0%BD%84%E0%BC%8B%E0%BD%94%E0%BD%BC%E0%BC%8B%E0%BD%93%E0%BD%B2%E0%BC%8B%E0%BD%A6%E0%BE%90%E0%BE%B1%E0%BD%BA%E0%BC%8B%E0%BD%96%E0%BD%BC%E0%BC%8B%E0%BD%A2%E0%BD%BA%E0%BC%8B%E0%BD%A2%E0%BD%BA%E0%BC%8B%E0%BD%91%E0%BD%84%E0%BC%8C%E0%BC%8D[int-text-justify]
 Add the text below, and adjust the box width to check for justification.
 
 རྒྱལ་ཁབ་ཐམས་ཅད་ཀྱི་དོན་དུ་ཡོངས་ཁྱབ་གསལ་བསྒྲགས་འགྲོ་བ་མིའི་ཐོབ་ཐང་འདི་དག་ཀུན་གྱི་མིག་དཔེ་ལྟ་བུར་ཡོངས་སུ་འགྲུབ་པར་བྱེད་པའི་མཐའ་དོན་སྙིང་པོ་ནི་སྐྱེ་བོ་རེ་རེ་དང༌།
