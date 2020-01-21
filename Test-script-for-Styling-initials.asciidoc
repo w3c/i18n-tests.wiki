@@ -4,7 +4,7 @@
 
 
 #### ■ `::first-letter` selects text.
-http://w3c.github.io/i18n-tests/css-text/interactive/int-initial-letters-000
+http://w3c.github.io/i18n-tests/exploratory/initials/int-initial-letters
 Add the following text. Test passes if the initial character is green.
 
 வாழ்வதற்கும், சுதந்திரத்திற்கும் பாதுகாப்பிற்கும் சகலரும் உரிமையுடையோராவர்.
@@ -16,7 +16,7 @@ Add the following text. Test passes if the initial character is green.
 
 
 #### ■ `initial-letter` increases the size of text it is applied to.
-http://w3c.github.io/i18n-tests/css-text/interactive/int-initial-letters-000
+http://w3c.github.io/i18n-tests/exploratory/initials/int-initial-letters
 Add the following text. Test passes if the initial character is 2 lines high when `initial-letters` or `-webkit-initial-letter` is set to 2.
 
 வாழ்வதற்கும், சுதந்திரத்திற்கும் பாதுகாப்பிற்கும் சகலரும் உரிமையுடையோராவர்.
@@ -39,7 +39,7 @@ Add the following text. Test passes if the initial character is 2 lines high whe
 
 #### ■ `::first-letter` will select grapheme clusters (ie. base + combining characters) as a basic unit, including prescript and double-sided vowel-signs.
 
-http://w3c.github.io/i18n-tests/css-text/interactive/int-first-letter-000
+http://w3c.github.io/i18n-tests/exploratory/initials/int-initial-letters
 Add the following text, then remove syllables one by one until you reach |. Test passes if the colouring affects a base character plus all following combining characters.
 
 கிகீகுகூகா 
@@ -54,7 +54,7 @@ Add the following text, then remove syllables one by one until you reach |. Test
 
 #### ■ `::first-letter` selection will keep conjuncts together.
 
-http://w3c.github.io/i18n-tests/css-text/interactive/int-first-letter-000
+http://w3c.github.io/i18n-tests/exploratory/initials/int-initial-letters
 Add the following text, then remove syllables one by one until you reach |. Test passes if the colouring affects the whole conjunct.
 
 ஸ்ரீநகர் 
@@ -69,7 +69,7 @@ Add the following text, then remove syllables one by one until you reach |. Test
 
 #### ■ [Exploratory] What will `::first-letter` select when with aytam precedes a syllable?
 
-http://w3c.github.io/i18n-tests/css-text/interactive/int-first-letter-000
+http://w3c.github.io/i18n-tests/exploratory/initials/int-initial-letters
 Add the following text. Check the initial state, then remove the first word and check again. Look to see whether the highlight applies only to the aytam, or to the aytam plus the following syllable.
 
 ஃபோரியர்
@@ -82,7 +82,7 @@ Add the following text. Check the initial state, then remove the first word and 
 
 #### ■ `::first-letter` will select punctuation used at the beginning of a line in addition to the following letter(s).
 
-http://w3c.github.io/i18n-tests/css-text/interactive/int-first-letter-000
+http://w3c.github.io/i18n-tests/exploratory/initials/int-initial-letters
 Copy each of the following lines to the test, one by one. Test passes if the punctuation and the following character are highlighted.
 
 “தனது சொந்த நாடு உட்பட ஏதேனும் நாட்டை விட்டுச் செல்லவும் தத்தமது நாட்டுக்குத் திரும்பவும் ஒவ்வொருவருக்கும் உரிமையுண்டு.
@@ -101,7 +101,7 @@ Copy each of the following lines to the test, one by one. Test passes if the pun
 
 
 #### ■ `initial-letter` sets the height of highlighted text to the number of lines specified.
-http://w3c.github.io/i18n-tests/css-text/interactive/int-initial-letters-000
+http://w3c.github.io/i18n-tests/exploratory/initials/int-initial-letters
 Add the following text, and set `initial-letters` or `-webkit-initial-letter` to 2, then 3. Test passes if the bottom of the initial syllable aligns with the bottom of the line indicated.
 
 சொந்த நாடு உட்பட ஏதேனும் நாட்டை விட்டுச் செல்லவும் தத்தமது நாட்டுக்குத் திரும்பவும் ஒவ்வொருவருக்கும் உரிமையுண்டு.
@@ -114,7 +114,7 @@ Add the following text, and set `initial-letters` or `-webkit-initial-letter` to
 
 
 #### ■ When `initial-letter` is applied, letters that have descenders will be accommodated by opening up an additional line.
-http://w3c.github.io/i18n-tests/css-text/interactive/int-initial-letters-000
+http://w3c.github.io/i18n-tests/exploratory/initials/int-initial-letters
 Add the following text. Delete leading syllables one by one as far as |.
 
 இஒஐஔ தஜஹ ஞழ தனது 
