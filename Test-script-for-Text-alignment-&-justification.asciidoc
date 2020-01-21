@@ -155,6 +155,69 @@ Check that வொ **is** separated, but that ரு and க் do **not** break 
 
 
 
+
+## Thai
+
+### Justification
+
+#### ■ The browser will justify Thai text by stretching the inter-phrase spacing.
+
+ภาษาไทย หรือ ภาษาไทยกลาง เป็นภาษาราชการและภาษาประจำชาติของประเทศไทย ภาษาไทยเป็นภาษาในกลุ่มภาษาไทซึ่งเป็นกลุ่มย่อยของตระกูลภาษาขร้า-ไท สันนิษฐานว่า
+
+https://w3c.github.io/i18n-tests/exploratory/justification/int-text-justify?lang=th&fontSize=26&fontFamily=&width=454&textAlign=justify&textJustify=auto&textAlignLast=auto&text=%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B9%84%E0%B8%97%E0%B8%A2%20%E0%B8%AB%E0%B8%A3%E0%B8%B7%E0%B8%AD%20%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87%20%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%88%E0%B8%B3%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%97%E0%B8%A8%E0%B9%84%E0%B8%97%E0%B8%A2%20%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B9%83%E0%B8%99%E0%B8%81%E0%B8%A5%E0%B8%B8%E0%B9%88%E0%B8%A1%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B9%84%E0%B8%97%E0%B8%8B%E0%B8%B6%E0%B9%88%E0%B8%87%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%81%E0%B8%A5%E0%B8%B8%E0%B9%88%E0%B8%A1%E0%B8%A2%E0%B9%88%E0%B8%AD%E0%B8%A2%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%95%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%B9%E0%B8%A5%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B8%82%E0%B8%A3%E0%B9%89%E0%B8%B2-%E0%B9%84%E0%B8%97%20%E0%B8%AA%E0%B8%B1%E0%B8%99%E0%B8%99%E0%B8%B4%E0%B8%A9%E0%B8%90%E0%B8%B2%E0%B8%99%E0%B8%A7%E0%B9%88%E0%B8%B2[int-text-justify]
+Adjust the box width to check the justification behaviour.
+
+
+* Firefox/72.0 yes 
+* Safari/605.1.15: 
+* Chrome/79.0.3945.117 
+
+
+
+#### ■ [Exploratory] Does the browser also stretch inter-character spacing when the spaces between phrases become quite wide?.
+
+ภาษาไทย หรือ ภาษาไทยกลาง เป็นภาษาราชการและภาษาประจำชาติของประเทศไทย ภาษาไทยเป็นภาษาในกลุ่มภาษาไทซึ่งเป็นกลุ่มย่อยของตระกูลภาษาขร้า-ไท สันนิษฐานว่า
+
+https://w3c.github.io/i18n-tests/exploratory/justification/int-text-justify?lang=th&fontSize=26&fontFamily=&width=454&textAlign=justify&textJustify=auto&textAlignLast=auto&text=%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B9%84%E0%B8%97%E0%B8%A2%20%E0%B8%AB%E0%B8%A3%E0%B8%B7%E0%B8%AD%20%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87%20%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%88%E0%B8%B3%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%97%E0%B8%A8%E0%B9%84%E0%B8%97%E0%B8%A2%20%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B9%83%E0%B8%99%E0%B8%81%E0%B8%A5%E0%B8%B8%E0%B9%88%E0%B8%A1%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B9%84%E0%B8%97%E0%B8%8B%E0%B8%B6%E0%B9%88%E0%B8%87%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%81%E0%B8%A5%E0%B8%B8%E0%B9%88%E0%B8%A1%E0%B8%A2%E0%B9%88%E0%B8%AD%E0%B8%A2%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%95%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%B9%E0%B8%A5%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B8%82%E0%B8%A3%E0%B9%89%E0%B8%B2-%E0%B9%84%E0%B8%97%20%E0%B8%AA%E0%B8%B1%E0%B8%99%E0%B8%99%E0%B8%B4%E0%B8%A9%E0%B8%90%E0%B8%B2%E0%B8%99%E0%B8%A7%E0%B9%88%E0%B8%B2[int-text-justify]
+Adjust the box width to create situations where the are potentially large spaces between phrases.
+
+
+* Firefox/72.0 no 
+* Safari/605.1.15: 
+* Chrome/79.0.3945.117 
+
+
+
+#### ■ [Exploratory] When a single phrase fits on a line, with room to grow to the right, does the browser  stretch inter-character spacing across the line to maintain the right margin?.
+
+ภาษาไทย หรือ ภาษาไทยกลาง เป็นภาษาราชการและภาษาประจำชาติของประเทศไทย ภาษาไทยเป็นภาษาในกลุ่มภาษาไทซึ่งเป็นกลุ่มย่อยของตระกูลภาษาขร้า-ไท สันนิษฐานว่า
+
+https://w3c.github.io/i18n-tests/exploratory/justification/int-text-justify?lang=th&fontSize=26&fontFamily=&width=454&textAlign=justify&textJustify=auto&textAlignLast=auto&text=%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B9%84%E0%B8%97%E0%B8%A2%20%E0%B8%AB%E0%B8%A3%E0%B8%B7%E0%B8%AD%20%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87%20%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%88%E0%B8%B3%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%97%E0%B8%A8%E0%B9%84%E0%B8%97%E0%B8%A2%20%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B9%83%E0%B8%99%E0%B8%81%E0%B8%A5%E0%B8%B8%E0%B9%88%E0%B8%A1%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B9%84%E0%B8%97%E0%B8%8B%E0%B8%B6%E0%B9%88%E0%B8%87%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%81%E0%B8%A5%E0%B8%B8%E0%B9%88%E0%B8%A1%E0%B8%A2%E0%B9%88%E0%B8%AD%E0%B8%A2%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%95%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%B9%E0%B8%A5%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B8%82%E0%B8%A3%E0%B9%89%E0%B8%B2-%E0%B9%84%E0%B8%97%20%E0%B8%AA%E0%B8%B1%E0%B8%99%E0%B8%99%E0%B8%B4%E0%B8%A9%E0%B8%90%E0%B8%B2%E0%B8%99%E0%B8%A7%E0%B9%88%E0%B8%B2[int-text-justify]
+Adjust the box width to create a situation where a single phrase fits on a line (because the next phrase begins with a longish word). Check whether the inter-character spacing of that line is stretched.
+
+
+* Firefox/72.0 no 
+* Safari/605.1.15: 
+* Chrome/79.0.3945.117 
+
+
+
+#### ■ [Exploratory] Do ZWSP characters make any difference to the justification behaviour?.
+
+ภาษา​ไทย หรือ ภาษา​ไทย​กลาง เป็น​ภาษา​ราชการ​และ​ภาษา​ประจำ​ชาติ​ของ​ประเทศไทย ภาษา​ไทย​เป็น​ภาษา​ใน​กลุ่ม​ภาษา​ไท​ซึ่ง​เป็นก​ลุ่ม​ย่อย​ของ​ตระ​กูล​ภาษา​ขร้า-ไท ​สันนิษฐาน​ว่า
+
+https://w3c.github.io/i18n-tests/exploratory/justification/int-text-justify?lang=th&fontSize=26&fontFamily=&width=454&textAlign=justify&textJustify=auto&textAlignLast=auto&text=%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E2%80%8B%E0%B9%84%E0%B8%97%E0%B8%A2%20%E0%B8%AB%E0%B8%A3%E0%B8%B7%E0%B8%AD%20%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E2%80%8B%E0%B9%84%E0%B8%97%E0%B8%A2%E2%80%8B%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87%20%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E2%80%8B%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E2%80%8B%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%81%E0%B8%B2%E0%B8%A3%E2%80%8B%E0%B9%81%E0%B8%A5%E0%B8%B0%E2%80%8B%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E2%80%8B%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%88%E0%B8%B3%E2%80%8B%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E2%80%8B%E0%B8%82%E0%B8%AD%E0%B8%87%E2%80%8B%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%97%E0%B8%A8%E0%B9%84%E0%B8%97%E0%B8%A2%20%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E2%80%8B%E0%B9%84%E0%B8%97%E0%B8%A2%E2%80%8B%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E2%80%8B%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E2%80%8B%E0%B9%83%E0%B8%99%E2%80%8B%E0%B8%81%E0%B8%A5%E0%B8%B8%E0%B9%88%E0%B8%A1%E2%80%8B%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E2%80%8B%E0%B9%84%E0%B8%97%E2%80%8B%E0%B8%8B%E0%B8%B6%E0%B9%88%E0%B8%87%E2%80%8B%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%81%E2%80%8B%E0%B8%A5%E0%B8%B8%E0%B9%88%E0%B8%A1%E2%80%8B%E0%B8%A2%E0%B9%88%E0%B8%AD%E0%B8%A2%E2%80%8B%E0%B8%82%E0%B8%AD%E0%B8%87%E2%80%8B%E0%B8%95%E0%B8%A3%E0%B8%B0%E2%80%8B%E0%B8%81%E0%B8%B9%E0%B8%A5%E2%80%8B%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E2%80%8B%E0%B8%82%E0%B8%A3%E0%B9%89%E0%B8%B2-%E0%B9%84%E0%B8%97%20%E2%80%8B%E0%B8%AA%E0%B8%B1%E0%B8%99%E0%B8%99%E0%B8%B4%E0%B8%A9%E0%B8%90%E0%B8%B2%E0%B8%99%E2%80%8B%E0%B8%A7%E0%B9%88%E0%B8%B2[int-text-justify]
+Adjust the box width to test the justification behaviour seen in the previous tests.
+
+
+* Firefox/72.0 no 
+* Safari/605.1.15: 
+* Chrome/79.0.3945.117 
+
+
+
+
+
 ## Tibetan
 
 ### Justification
