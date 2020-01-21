@@ -112,8 +112,7 @@ uses the text below; sets `text-align-last:justify`. Adjust the box width so tha
 
 #### ■ With just `text-align:justify` set, the browser will justify the text in HTML and in a textarea.
 
-https://w3c.github.io/i18n-tests/exploratory/justification/int-text-justify.html
-Add the text below, and adjust the box width.
+https://w3c.github.io/i18n-tests/exploratory/justification/int-text-justify?lang=ta&fontSize=26&fontFamily=&width=486&textAlign=justify&textJustify=auto&textAlignLast=auto&text=%E0%AE%A4%E0%AE%A9%E0%AE%A4%E0%AF%81%20%E0%AE%9A%E0%AF%8A%E0%AE%A8%E0%AF%8D%E0%AE%A4%20%E0%AE%A8%E0%AE%BE%E0%AE%9F%E0%AF%81%20%E0%AE%89%E0%AE%9F%E0%AF%8D%E0%AE%AA%E0%AE%9F%20%E0%AE%8F%E0%AE%A4%E0%AF%87%E0%AE%A9%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%A8%E0%AE%BE%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%88%20%E0%AE%B5%E0%AE%BF%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%9A%E0%AF%8D%20%E0%AE%9A%E0%AF%86%E0%AE%B2%E0%AF%8D%E0%AE%B2%E0%AE%B5%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%A4%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%AE%E0%AE%A4%E0%AF%81%20%E0%AE%A8%E0%AE%BE%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%A4%E0%AF%8D%20%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AE%B5%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%92%E0%AE%B5%E0%AF%8D%E0%AE%B5%E0%AF%8A%E0%AE%B0%E0%AF%81%E0%AE%B5%E0%AE%B0%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%89%E0%AE%B0%E0%AE%BF%E0%AE%AE%E0%AF%88%E0%AE%AF%E0%AF%81%E0%AE%A3%E0%AF%8D%E0%AE%9F%E0%AF%81[int-text-justify] uses the text below; sets `text-align:justify`. Adjust the box width to check for justification.
 
 தனது சொந்த நாடு உட்பட ஏதேனும் நாட்டை விட்டுச் செல்லவும் தத்தமது நாட்டுக்குத் திரும்பவும் ஒவ்வொருவருக்கும் உரிமையுண்டு.
 
@@ -123,8 +122,8 @@ Add the text below, and adjust the box width.
 
 #### ■ When large gaps appear between words the browser will automatically expand/contract the inter-character spacing to reduce the size of the gaps. 
 
-https://w3c.github.io/i18n-tests/exploratory/justification/int-text-justify.html
-Add the text below, and adjust the box width.
+https://w3c.github.io/i18n-tests/exploratory/justification/int-text-justify?lang=ta&fontSize=26&fontFamily=&width=657&textAlign=justify&textJustify=auto&textAlignLast=auto&text=%E0%AE%A4%E0%AE%A9%E0%AE%A4%E0%AF%81%20%E0%AE%9A%E0%AF%8A%E0%AE%A8%E0%AF%8D%E0%AE%A4%20%E0%AE%A8%E0%AE%BE%E0%AE%9F%E0%AF%81%20%E0%AE%89%E0%AE%9F%E0%AF%8D%E0%AE%AA%E0%AE%9F%20%E0%AE%8F%E0%AE%A4%E0%AF%87%E0%AE%A9%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%A8%E0%AE%BE%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%88%20%E0%AE%B5%E0%AE%BF%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%9A%E0%AF%8D%20%E0%AE%9A%E0%AF%86%E0%AE%B2%E0%AF%8D%E0%AE%B2%E0%AE%B5%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%A4%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%AE%E0%AE%A4%E0%AF%81%20%E0%AE%A8%E0%AE%BE%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%A4%E0%AF%8D%20%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AE%B5%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%92%E0%AE%B5%E0%AF%8D%E0%AE%B5%E0%AF%8A%E0%AE%B0%E0%AF%81%E0%AE%B5%E0%AE%B0%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%89%E0%AE%B0%E0%AE%BF%E0%AE%AE%E0%AF%88%E0%AE%AF%E0%AF%81%E0%AE%A3%E0%AF%8D%E0%AE%9F%E0%AF%81[int-text-justify] uses the text below; sets `text-align:justify`.
+Adjust the box width to create a situation which would have wide spaces unless filled by inter-character stretching.
 
 தனது சொந்த நாடு உட்பட ஏதேனும் நாட்டை விட்டுச் செல்லவும் தத்தமது நாட்டுக்குத் திரும்பவும் ஒவ்வொருவருக்கும் உரிமையுண்டு.
 
@@ -134,8 +133,8 @@ Add the text below, and adjust the box width.
  
 #### ■ When a narrow column means that only one word fits on a line, the word will be stretched to fit the whole width of the column.
 
-https://w3c.github.io/i18n-tests/exploratory/justification/int-text-justify.html
-Add the text below, and adjust the box width so that the word ஒவ்வொருவருக்கும் appears alone on a line.
+https://w3c.github.io/i18n-tests/exploratory/justification/int-text-justify?lang=ta&fontSize=26&fontFamily=&width=331&textAlign=justify&textJustify=auto&textAlignLast=auto&text=%E0%AE%A8%E0%AE%BE%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%A4%E0%AF%8D%20%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AE%B5%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%92%E0%AE%B5%E0%AF%8D%E0%AE%B5%E0%AF%8A%E0%AE%B0%E0%AF%81%E0%AE%B5%E0%AE%B0%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%89%E0%AE%B0%E0%AE%BF%E0%AE%AE%E0%AF%88%E0%AE%AF%E0%AF%81%E0%AE%A3%E0%AF%8D%E0%AE%9F%E0%AF%81[int-text-justify] uses the text below; sets `text-align:justify`.
+Adjust the box width so that the word ஒவ்வொருவருக்கும் appears alone on a line.
 
 நாட்டுக்குத் திரும்பவும் ஒவ்வொருவருக்கும் உரிமையுண்டு.
 
@@ -145,8 +144,8 @@ Add the text below, and adjust the box width so that the word ஒவ்வொர
 
 #### ■ When 'inter-character' spacing is applied by the browser equal space is added between all unligated spacing glyphs, including between the glyphs forming vowel-signs and their base characters, but ligated glyphs and non-spacing combining characters are not separated from the base.
 
-https://w3c.github.io/i18n-tests/exploratory/justification/int-text-justify.html
-Add the text below, and adjust the box width so that the word ஒவ்வொருவருக்கும் appears alone on a line. 
+https://w3c.github.io/i18n-tests/exploratory/justification/int-text-justify?lang=ta&fontSize=26&fontFamily=&width=331&textAlign=justify&textJustify=auto&textAlignLast=auto&text=%E0%AE%92%E0%AE%B5%E0%AF%8D%E0%AE%B5%E0%AF%8A%E0%AE%B0%E0%AF%81%E0%AE%B5%E0%AE%B0%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%92%E0%AE%B5%E0%AF%8D%E0%AE%B5%E0%AF%8A%E0%AE%B0%E0%AF%81%E0%AE%B5%E0%AE%B0%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%A4%E0%AE%A9%E0%AE%A4%E0%AF%81%20%E0%AE%9A%E0%AF%8A%E0%AE%A8%E0%AF%8D%E0%AE%A4%20%E0%AE%A8%E0%AE%BE%E0%AE%9F%E0%AF%81%20%E0%AE%89%E0%AE%9F%E0%AF%8D%E0%AE%AA%E0%AE%9F%20%E0%AE%8F%E0%AE%A4%E0%AF%87%E0%AE%A9%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%A8%E0%AE%BE%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%88%20%E0%AE%B5%E0%AE%BF%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%9A%E0%AF%8D%20%E0%AE%9A%E0%AF%86%E0%AE%B2%E0%AF%8D%E0%AE%B2%E0%AE%B5%E0%AF%81%E0%AE%AE%E0%AF%8D[int-text-justify] uses the text below; sets `text-align:justify`. 
+Adjust the box width so that the word ஒவ்வொருவருக்கும் appears alone on a line, then check what has gaps and what doesn't. 
 Check that வொ **is** separated, but that ரு and க் do **not** break apart.
 
 ஒவ்வொருவருக்கும் ஒவ்வொருவருக்கும் தனது சொந்த நாடு உட்பட ஏதேனும் நாட்டை விட்டுச் செல்லவும் தத்தமது நாட்டுக்குத் திரும்பவும் ஒவ்வொருவருக்கும் உரிமையுண்டு.
@@ -163,7 +162,8 @@ Check that வொ **is** separated, but that ரு and க் do **not** break 
 #### ■ With just `text-align:justify` set, the browser will justify Tibetan text with no spaces.
 
 https://w3c.github.io/i18n-tests/exploratory/justification/int-text-justify?lang=bo&fontSize=40&fontFamily=&width=441&textAlign=justify&textJustify=auto&textAlignLast=auto&text=%E0%BD%A2%E0%BE%92%E0%BE%B1%E0%BD%A3%E0%BC%8B%E0%BD%81%E0%BD%96%E0%BC%8B%E0%BD%90%E0%BD%98%E0%BD%A6%E0%BC%8B%E0%BD%85%E0%BD%91%E0%BC%8B%E0%BD%80%E0%BE%B1%E0%BD%B2%E0%BC%8B%E0%BD%91%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%91%E0%BD%B4%E0%BC%8B%E0%BD%A1%E0%BD%BC%E0%BD%84%E0%BD%A6%E0%BC%8B%E0%BD%81%E0%BE%B1%E0%BD%96%E0%BC%8B%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BC%8B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%82%E0%BD%A6%E0%BC%8B%E0%BD%A0%E0%BD%82%E0%BE%B2%E0%BD%BC%E0%BC%8B%E0%BD%96%E0%BC%8B%E0%BD%98%E0%BD%B2%E0%BD%A0%E0%BD%B2%E0%BC%8B%E0%BD%90%E0%BD%BC%E0%BD%96%E0%BC%8B%E0%BD%90%E0%BD%84%E0%BC%8B%E0%BD%A0%E0%BD%91%E0%BD%B2%E0%BC%8B%E0%BD%91%E0%BD%82%E0%BC%8B%E0%BD%80%E0%BD%B4%E0%BD%93%E0%BC%8B%E0%BD%82%E0%BE%B1%E0%BD%B2%E0%BC%8B%E0%BD%98%E0%BD%B2%E0%BD%82%E0%BC%8B%E0%BD%91%E0%BD%94%E0%BD%BA%E0%BC%8B%E0%BD%A3%E0%BE%9F%E0%BC%8B%E0%BD%96%E0%BD%B4%E0%BD%A2%E0%BC%8B%E0%BD%A1%E0%BD%BC%E0%BD%84%E0%BD%A6%E0%BC%8B%E0%BD%A6%E0%BD%B4%E0%BC%8B%E0%BD%A0%E0%BD%82%E0%BE%B2%E0%BD%B4%E0%BD%96%E0%BC%8B%E0%BD%94%E0%BD%A2%E0%BC%8B%E0%BD%96%E0%BE%B1%E0%BD%BA%E0%BD%91%E0%BC%8B%E0%BD%94%E0%BD%A0%E0%BD%B2%E0%BC%8B%E0%BD%98%E0%BD%90%E0%BD%A0%E0%BC%8B%E0%BD%91%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%A6%E0%BE%99%E0%BD%B2%E0%BD%84%E0%BC%8B%E0%BD%94%E0%BD%BC%E0%BC%8B%E0%BD%93%E0%BD%B2%E0%BC%8B%E0%BD%A6%E0%BE%90%E0%BE%B1%E0%BD%BA%E0%BC%8B%E0%BD%96%E0%BD%BC%E0%BC%8B%E0%BD%A2%E0%BD%BA%E0%BC%8B%E0%BD%A2%E0%BD%BA%E0%BC%8B%E0%BD%91%E0%BD%84%E0%BC%8C%E0%BC%8D[int-text-justify]
-Add the text below, and adjust the box width to check for justification.
+uses the text below; sets `text-align:justify`.
+Adjust the box width to check for justification.
 
 རྒྱལ་ཁབ་ཐམས་ཅད་ཀྱི་དོན་དུ་ཡོངས་ཁྱབ་གསལ་བསྒྲགས་འགྲོ་བ་མིའི་ཐོབ་ཐང་འདི་དག་ཀུན་གྱི་མིག་དཔེ་ལྟ་བུར་ཡོངས་སུ་འགྲུབ་པར་བྱེད་པའི་མཐའ་དོན་སྙིང་པོ་ནི་སྐྱེ་བོ་རེ་རེ་དང༌།
 
@@ -173,8 +173,8 @@ Add the text below, and adjust the box width to check for justification.
 
 #### ■ With just `text-align:justify` set, the browser will justify Tibetan text with embedded ASCII spaces by stretching the spaces.
 
-https://w3c.github.io/i18n-tests/exploratory/justification/int-text-justify.html
-Add the text below, and adjust the box width.
+https://w3c.github.io/i18n-tests/exploratory/justification/int-text-justify?lang=bo&fontSize=40&fontFamily=&width=441&textAlign=justify&textJustify=auto&textAlignLast=auto&text=%E0%BD%A2%E0%BE%92%E0%BE%B1%E0%BD%A3%E0%BC%8B%E0%BD%81%E0%BD%96%E0%BC%8B%E0%BD%90%E0%BD%98%E0%BD%A6%E0%BC%8B%E0%BD%85%E0%BD%91%E0%BC%8B%E0%BD%80%E0%BE%B1%E0%BD%B2%E0%BC%8B%E0%BD%91%E0%BD%BC%E0%BD%93%E0%BC%8B%20%E0%BD%91%E0%BD%B4%E0%BC%8B%E0%BD%A1%E0%BD%BC%E0%BD%84%E0%BD%A6%E0%BC%8B%E0%BD%81%E0%BE%B1%E0%BD%96%E0%BC%8B%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BC%8B%20%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%82%E0%BD%A6%E0%BC%8B%E0%BD%A0%E0%BD%82%E0%BE%B2%E0%BD%BC%E0%BC%8B%E0%BD%96%E0%BC%8B%E0%BD%98%E0%BD%B2%E0%BD%A0%E0%BD%B2%E0%BC%8B%E0%BD%90%E0%BD%BC%E0%BD%96%E0%BC%8B%E0%BD%90%E0%BD%84%E0%BC%8B%20%E0%BD%A0%E0%BD%91%E0%BD%B2%E0%BC%8B%E0%BD%91%E0%BD%82%E0%BC%8B%E0%BD%80%E0%BD%B4%E0%BD%93%E0%BC%8B%E0%BD%82%E0%BE%B1%E0%BD%B2%E0%BC%8B%E0%BD%98%E0%BD%B2%E0%BD%82%E0%BC%8B%E0%BD%91%E0%BD%94%E0%BD%BA%E0%BC%8B%E0%BD%A3%E0%BE%9F%E0%BC%8B%E0%BD%96%E0%BD%B4%E0%BD%A2%E0%BC%8B%20%E0%BD%A1%E0%BD%BC%E0%BD%84%E0%BD%A6%E0%BC%8B%E0%BD%A6%E0%BD%B4%E0%BC%8B%E0%BD%A0%E0%BD%82%E0%BE%B2%E0%BD%B4%E0%BD%96%E0%BC%8B%E0%BD%94%E0%BD%A2%E0%BC%8B%E0%BD%96%E0%BE%B1%E0%BD%BA%E0%BD%91%E0%BC%8B%E0%BD%94%E0%BD%A0%E0%BD%B2%E0%BC%8B%E0%BD%98%E0%BD%90%E0%BD%A0%E0%BC%8B%E0%BD%91%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%A6%E0%BE%99%E0%BD%B2%E0%BD%84%E0%BC%8B%E0%BD%94%E0%BD%BC%E0%BC%8B%E0%BD%93%E0%BD%B2%E0%BC%8B%E0%BD%A6%E0%BE%90%E0%BE%B1%E0%BD%BA%E0%BC%8B%E0%BD%96%E0%BD%BC%E0%BC%8B%E0%BD%A2%E0%BD%BA%E0%BC%8B%E0%BD%A2%E0%BD%BA%E0%BC%8B%E0%BD%91%E0%BD%84%E0%BC%8C%E0%BC%8D[int-text-justify] uses the text below; sets `text-align:justify`.
+Adjust the box width to see whether the spaces are enlarged.
 
 རྒྱལ་ཁབ་ཐམས་ཅད་ཀྱི་དོན་ དུ་ཡོངས་ཁྱབ་གསལ་ བསྒྲགས་འགྲོ་བ་མིའི་ཐོབ་ཐང་ འདི་དག་ཀུན་གྱི་མིག་དཔེ་ལྟ་བུར་ ཡོངས་སུ་འགྲུབ་པར་བྱེད་པའི་མཐའ་དོན་སྙིང་པོ་ནི་སྐྱེ་བོ་རེ་རེ་དང༌།
 
@@ -185,8 +185,8 @@ Add the text below, and adjust the box width.
 
 #### ■ With just `text-align:justify` set, the browser will justify Tibetan text with embedded _no-break_ spaces by stretching the spaces.
 
-https://w3c.github.io/i18n-tests/exploratory/justification/int-text-justify.html
-Add the text below, and adjust the box width.
+https://w3c.github.io/i18n-tests/exploratory/justification/int-text-justify?lang=bo&fontSize=40&fontFamily=&width=441&textAlign=justify&textJustify=auto&textAlignLast=auto&text=%E0%BD%A2%E0%BE%92%E0%BE%B1%E0%BD%A3%E0%BC%8B%E0%BD%81%E0%BD%96%E0%BC%8B%E0%BD%90%E0%BD%98%E0%BD%A6%E0%BC%8B%E0%BD%85%E0%BD%91%E0%BC%8B%E0%BD%80%E0%BE%B1%E0%BD%B2%E0%BC%8B%E0%BD%91%E0%BD%BC%E0%BD%93%E0%BC%8B%26nbsp%3B%E0%BD%91%E0%BD%B4%E0%BC%8B%E0%BD%A1%E0%BD%BC%E0%BD%84%E0%BD%A6%E0%BC%8B%E0%BD%81%E0%BE%B1%E0%BD%96%E0%BC%8B%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BC%8B%26nbsp%3B%E0%BD%96%E0%BD%A6%E0%BE%92%E0%BE%B2%E0%BD%82%E0%BD%A6%E0%BC%8B%E0%BD%A0%E0%BD%82%E0%BE%B2%E0%BD%BC%E0%BC%8B%E0%BD%96%E0%BC%8B%E0%BD%98%E0%BD%B2%E0%BD%A0%E0%BD%B2%E0%BC%8B%E0%BD%90%E0%BD%BC%E0%BD%96%E0%BC%8B%E0%BD%90%E0%BD%84%E0%BC%8B%26nbsp%3B%E0%BD%A0%E0%BD%91%E0%BD%B2%E0%BC%8B%E0%BD%91%E0%BD%82%E0%BC%8B%E0%BD%80%E0%BD%B4%E0%BD%93%E0%BC%8B%E0%BD%82%E0%BE%B1%E0%BD%B2%E0%BC%8B%E0%BD%98%E0%BD%B2%E0%BD%82%E0%BC%8B%E0%BD%91%E0%BD%94%E0%BD%BA%E0%BC%8B%E0%BD%A3%E0%BE%9F%E0%BC%8B%E0%BD%96%E0%BD%B4%E0%BD%A2%E0%BC%8B%26nbsp%3B%E0%BD%A1%E0%BD%BC%E0%BD%84%E0%BD%A6%E0%BC%8B%E0%BD%A6%E0%BD%B4%E0%BC%8B%E0%BD%A0%E0%BD%82%E0%BE%B2%E0%BD%B4%E0%BD%96%E0%BC%8B%E0%BD%94%E0%BD%A2%E0%BC%8B%E0%BD%96%E0%BE%B1%E0%BD%BA%E0%BD%91%E0%BC%8B%E0%BD%94%E0%BD%A0%E0%BD%B2%E0%BC%8B%E0%BD%98%E0%BD%90%E0%BD%A0%E0%BC%8B%E0%BD%91%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%A6%E0%BE%99%E0%BD%B2%E0%BD%84%E0%BC%8B%E0%BD%94%E0%BD%BC%E0%BC%8B%E0%BD%93%E0%BD%B2%E0%BC%8B%E0%BD%A6%E0%BE%90%E0%BE%B1%E0%BD%BA%E0%BC%8B%E0%BD%96%E0%BD%BC%E0%BC%8B%E0%BD%A2%E0%BD%BA%E0%BC%8B%E0%BD%A2%E0%BD%BA%E0%BC%8B%E0%BD%91%E0%BD%84%E0%BC%8C%E0%BC%8D[int-text-justify] uses the text below; sets `text-align:justify`.
+Adjust the box width to see whether the spaces (which are no-break spaces) are enlarged.
 
 རྒྱལ་ཁབ་ཐམས་ཅད་ཀྱི་དོན་&nbsp;དུ་ཡོངས་ཁྱབ་གསལ་&nbsp;བསྒྲགས་འགྲོ་བ་མིའི་ཐོབ་ཐང་&nbsp;འདི་དག་ཀུན་གྱི་མིག་དཔེ་ལྟ་བུར་&nbsp;ཡོངས་སུ་འགྲུབ་པར་བྱེད་པའི་མཐའ་དོན་སྙིང་པོ་ནི་སྐྱེ་བོ་རེ་རེ་དང༌།
 
