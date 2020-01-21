@@ -168,9 +168,9 @@ https://w3c.github.io/i18n-tests/exploratory/justification/int-text-justify?lang
 Adjust the box width to check the justification behaviour.
 
 
-* Firefox/72.0 yes 
-* Safari/605.1.15: 
-* Chrome/79.0.3945.117 
+* Firefox/72.0 yes in HTML, but no in the textarea
+* Safari/605.1.15 same as Firefox
+* Chrome/79.0.3945.117 yes in HTML and the textarea too
 
 
 
@@ -183,8 +183,8 @@ Adjust the box width to create situations where the are potentially large spaces
 
 
 * Firefox/72.0 no 
-* Safari/605.1.15: 
-* Chrome/79.0.3945.117 
+* Safari/605.1.15 no
+* Chrome/79.0.3945.117 no
 
 
 
@@ -197,8 +197,8 @@ Adjust the box width to create a situation where a single phrase fits on a line 
 
 
 * Firefox/72.0 no 
-* Safari/605.1.15: 
-* Chrome/79.0.3945.117 
+* Safari/605.1.15 no
+* Chrome/79.0.3945.117 no
 
 
 
@@ -211,8 +211,8 @@ Adjust the box width to test the justification behaviour seen in the previous te
 
 
 * Firefox/72.0 no 
-* Safari/605.1.15: 
-* Chrome/79.0.3945.117 
+* Safari/605.1.15 no
+* Chrome/79.0.3945.117 no 
 
 
 
