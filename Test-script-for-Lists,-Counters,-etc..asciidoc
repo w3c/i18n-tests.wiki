@@ -6,11 +6,9 @@
 
 #### ■ It is possible to style the ::marker pseudo-element.
 
-http://w3c.github.io/i18n-tests/exploratory/lists/int-lists-v.html
-Add the following text. Select `decimal` as the `list-style-type`. Set `color` to `red`.
-Test passes if the digit and the full stop are coloured red.
+http://w3c.github.io/i18n-tests/exploratory/lists/int-lists?&text=%3Col%3E%3Cli%3Eone%3C%2Fli%3E%3Cli%3Etwo%3C%2Fli%3E%3Cli%3Ethree%3C%2Fli%3E%3C%2Fol%3E%0A&fontSize=36&height=250&listStyleType=decimal&color=red&textCombineUpright=none&writingMode=horizontal-tb[int-lists,color:red]
 
-<li>one</li><li>two</li><li>three</li>
+Test passes if the digit and the full stop are coloured red.
 
 - Firefox/72.0 yes
 - Chrome/79.0.3945.117 no
@@ -19,11 +17,9 @@ Test passes if the digit and the full stop are coloured red.
 
 #### ■ Applying `text-combine-upright` to the ::marker pseudo-element allows for upright decimal counters.
 
-http://w3c.github.io/i18n-tests/exploratory/lists/int-lists-v.html
-Add the following text. Set `writing-mode` to `vertical-rl`. Set `text-combine-upright` to `all`. Select `list-style-type` as `decimal`. 
-Test passes if the digit and the full stop are upright and side-by-side above the top of the line.
+http://w3c.github.io/i18n-tests/exploratory/lists/int-lists?&text=%3Col%3E%3Cli%3Eone%3C%2Fli%3E%3Cli%3Etwo%3C%2Fli%3E%3Cli%3Ethree%3C%2Fli%3E%3C%2Fol%3E%0A&fontSize=36&height=250&color=inherit&textCombineUpright=all&writingMode=vertical-rl[int-lists,textCombineUpright:all]
 
-<li>one</li><li>two</li><li>three</li>
+Test passes if the digit and the full stop are upright and side-by-side above the top of the line.
 
 - Firefox/72.0 no
 - Chrome/79.0.3945.117 marker not stylable
@@ -38,11 +34,15 @@ Test passes if the digit and the full stop are upright and side-by-side above th
 
 #### ■ The 4 hiragana & katakana alphabetic styles work.
 
-http://w3c.github.io/i18n-tests/exploratory/lists/int-lists-v.html
-Add the following text. Set `list-style-type` in turn to `hiragana`, `katakana`, `hiragana-iroha`, and `katakana-iroha`.
-Test passes if the correct counters are used, and if the suffix is the fullwidth comma.
+http://w3c.github.io/i18n-tests/exploratory/lists/int-lists?text=%3Col%3E%3Cli%3Eone%3C%2Fli%3E%3Cli%3Etwo%3C%2Fli%3E%3Cli%3Ethree%3C%2Fli%3E%3C%2Fol%3E%0A&lang=ja&fontSize=36&height=250&listStyleType=hiragana&color=blue&textCombineUpright=none&writingMode=horizontal-tb[int-lists,listStyleType:hiragana]
 
-<li>one</li><li>two</li><li>three</li>
+http://w3c.github.io/i18n-tests/exploratory/lists/int-lists?text=%3Col%3E%3Cli%3Eone%3C%2Fli%3E%3Cli%3Etwo%3C%2Fli%3E%3Cli%3Ethree%3C%2Fli%3E%3C%2Fol%3E%0A&lang=ja&fontSize=36&height=250&listStyleType=hiragana-iroha&color=blue&textCombineUpright=none&writingMode=horizontal-tb[int-lists,listStyleType:hiragana-iroha]
+
+http://w3c.github.io/i18n-tests/exploratory/lists/int-lists?text=%3Col%3E%3Cli%3Eone%3C%2Fli%3E%3Cli%3Etwo%3C%2Fli%3E%3Cli%3Ethree%3C%2Fli%3E%3C%2Fol%3E%0A&lang=ja&fontSize=36&height=250&listStyleType=katakana&color=blue&textCombineUpright=none&writingMode=horizontal-tb[int-lists,listStyleType:katakana]
+
+http://w3c.github.io/i18n-tests/exploratory/lists/int-lists?text=%3Col%3E%3Cli%3Eone%3C%2Fli%3E%3Cli%3Etwo%3C%2Fli%3E%3Cli%3Ethree%3C%2Fli%3E%3C%2Fol%3E%0A&lang=ja&fontSize=36&height=250&listStyleType=katakana-iroha&color=blue&textCombineUpright=none&writingMode=horizontal-tb[int-lists,listStyleType:katakana-iroha]
+
+Test passes if the correct counters are used, and if the suffix is the fullwidth comma.
 
 * Firefox/72.0 yes
 * Safari/605.1.15 the counters are ok, but the suffix is a full stop
