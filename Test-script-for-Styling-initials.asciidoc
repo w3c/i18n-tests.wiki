@@ -16,10 +16,12 @@ Test passes if the initial character is green.
 
 
 #### ■ `initial-letter` increases the size of text it is applied to.
-http://w3c.github.io/i18n-tests/exploratory/initials/int-initial-letters
-Add the following text. Test passes if the initial character is 2 lines high when `initial-letters` or `-webkit-initial-letter` is set to 2.
 
-வாழ்வதற்கும், சுதந்திரத்திற்கும் பாதுகாப்பிற்கும் சகலரும் உரிமையுடையோராவர்.
+http://w3c.github.io/i18n-tests/exploratory/initials/int-initial-letters?&fontSize=36&width=400&initialLetters=2&text=Creating%20Initial%20Letters%3A%20This%20property%20specifies%20the%20size%20and%20sink%20for%20dropped%2C%20raised%2C%20and%20sunken%20initial%20letters%20as%20the%20number%20of%20lines%20spanned%2D[int-initial-letters, initial-letters:2]
+
+http://w3c.github.io/i18n-tests/exploratory/initials/int-initial-letters?&fontSize=36&width=400&webkitInitialLetters=2&text=Creating%20Initial%20Letters%3A%20This%20property%20specifies%20the%20size%20and%20sink%20for%20dropped%2C%20raised%2C%20and%20sunken%20initial%20letters%20as%20the%20number%20of%20lines%20spanned%2D[int-initial-letters, -webkit-initial-letters:2]
+
+Test passes if the initial character is 2 lines high when `initial-letters` or `-webkit-initial-letter` is set to 2.
 
 * Firefox/72.0 fails
 * Chrome/79.0.3945.117 fails
