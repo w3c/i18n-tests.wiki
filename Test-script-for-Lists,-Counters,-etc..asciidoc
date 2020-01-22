@@ -49,4 +49,35 @@ Test passes if the correct counters are used, and if the suffix is the fullwidth
 * Chrome/79.0.3945.117 same as Safari 
 
 
+#### ■ Japanese formal & informal styles work.
+
+http://w3c.github.io/i18n-tests/exploratory/lists/int-lists?text=%3Col%3E%3Cli%3Eone%3C%2Fli%3E%3Cli%3Etwo%3C%2Fli%3E%3Cli%3Ethree%3C%2Fli%3E%3C%2Fol%3E%0A&lang=ja&fontSize=36&height=250&listStyleType=japanese-formal&color=blue&textCombineUpright=none&writingMode=horizontal-tb[int-lists,listStyleType:japanese-formal]
+
+http://w3c.github.io/i18n-tests/exploratory/lists/int-lists?text=%3Col%3E%3Cli%3Eone%3C%2Fli%3E%3Cli%3Etwo%3C%2Fli%3E%3Cli%3Ethree%3C%2Fli%3E%3C%2Fol%3E%0A&lang=ja&fontSize=36&height=250&listStyleType=japanese-informal&color=blue&textCombineUpright=none&writingMode=horizontal-tb[int-lists,listStyleType:japanese-informal]
+
+Test passes if the correct counters are used, and if the suffix is the fullwidth comma.
+
+* Firefox/72.0 yes
+* Safari/605.1.15 
+* Chrome/79.0.3945.117 
+
+
+
+
+### Other useful styles
+
+#### ■ Dotted- and circled-decimal styles work.
+
+http://w3c.github.io/i18n-tests/exploratory/lists/int-lists?text=%3Col%3E%3Cli%3Eone%3C%2Fli%3E%3Cli%3Etwo%3C%2Fli%3E%3Cli%3Ethree%3C%2Fli%3E%3C%2Fol%3E%0A&lang=ja&fontSize=36&height=250&listStyleType=dotted-decimal&color=blue&textCombineUpright=none&writingMode=horizontal-tb[int-lists,listStyleType:dotted-decimal]
+
+http://w3c.github.io/i18n-tests/exploratory/lists/int-lists?text=%3Col%3E%3Cli%3Eone%3C%2Fli%3E%3Cli%3Etwo%3C%2Fli%3E%3Cli%3Ethree%3C%2Fli%3E%3C%2Fol%3E%0A&lang=ja&fontSize=36&height=250&listStyleType=circled-decimal&color=blue&textCombineUpright=none&writingMode=horizontal-tb[int-lists,listStyleType:circled-decimal]
+
+Test passes if the correct counters are used.
+
+* Firefox/72.0 Circled decimal doesn't work. Hard to tell whether dotted-decimal is used, since it looks like decimal.
+* Safari/605.1.15 
+* Chrome/79.0.3945.117 
+
+
+
 
