@@ -58,8 +58,8 @@ http://w3c.github.io/i18n-tests/exploratory/lists/int-lists?text=%3Col%3E%3Cli%3
 Test passes if the correct counters are used, and if the suffix is the fullwidth comma.
 
 * Firefox/72.0 yes
-* Safari/605.1.15 
-* Chrome/79.0.3945.117 
+* Safari/605.1.15 both fail 
+* Chrome/79.0.3945.117 both fail
 
 
 
@@ -74,9 +74,9 @@ http://w3c.github.io/i18n-tests/exploratory/lists/int-lists?text=%3Col%3E%3Cli%3
 
 Test passes if the correct counters are used. Check in horizontal and vertical text.
 
-* Firefox/72.0 Circled decimal doesn't work. Hard to tell whether dotted-decimal is used, since it looks like decimal.
-* Safari/605.1.15 
-* Chrome/79.0.3945.117 
+* Firefox/72.0 Both work. Though it's hard to tell for dotted-decimal in horizontal text, it stands upright in vertical lists. (text-combine-upright isn't needed)
+* Safari/605.1.15 fails, because custom counter-styles are not supported.
+* Chrome/79.0.3945.117 same as Safari
 
 
 
