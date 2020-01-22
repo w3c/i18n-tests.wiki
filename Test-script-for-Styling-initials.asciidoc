@@ -4,10 +4,9 @@
 
 
 #### ■ `::first-letter` selects text.
-http://w3c.github.io/i18n-tests/exploratory/initials/int-first-letter?lang=ta&fontSize=36&width=380&text=%E0%AE%B5%E0%AE%BE%E0%AE%B4%E0%AF%8D%E0%AE%B5%E0%AE%A4%E0%AE%B1%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%AE%E0%AF%8D%2C%20%E0%AE%9A%E0%AF%81%E0%AE%A4%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%B1%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%AA%E0%AE%BE%E0%AE%A4%E0%AF%81%E0%AE%95%E0%AE%BE%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%BF%E0%AE%B1%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%9A%E0%AE%95%E0%AE%B2%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%89%E0%AE%B0%E0%AE%BF%E0%AE%AE%E0%AF%88%E0%AE%AF%E0%AF%81%E0%AE%9F%E0%AF%88%E0%AE%AF%E0%AF%8B%E0%AE%B0%E0%AE%BE%E0%AE%B5%E0%AE%B0%E0%AF%8D[int-first-letter] uses the text below; ::first-letter is set to green. 
-Test passes if the initial character is green.
+http://w3c.github.io/i18n-tests/exploratory/initials/int-first-letter?&fontSize=36&width=380&text=The%20%3A%3Afirst-letter%20pseudo-element%20represents%20the%20first%20letter%20of%20an%20element%2C%20if%20it%20is%20not%20preceded%20by%20any%20other%20content%20(such%20as%20images%20or%20inline%20tables)%20on%20its%20line.%20[int-first-letter, ::first-letter { color:green; }] 
 
-வாழ்வதற்கும், சுதந்திரத்திற்கும் பாதுகாப்பிற்கும் சகலரும் உரிமையுடையோராவர்.
+Test passes if the initial character is green.
 
 - Firefox/72.0 ok
 - Chrome/79.0.3945.117 ok
@@ -41,30 +40,23 @@ Test passes if the initial character is 2 lines high when `initial-letters` or `
 
 #### ■ `::first-letter` will select grapheme clusters (ie. base + combining characters) as a basic unit, including prescript and double-sided vowel-signs.
 
-http://w3c.github.io/i18n-tests/exploratory/initials/int-first-letter?lang=ta&fontSize=36&width=380&text=%E0%AE%95%E0%AE%BF%E0%AE%95%E0%AF%80%E0%AE%95%E0%AF%81%E0%AE%95%E0%AF%82%E0%AE%95%E0%AE%BE%20%E0%AE%95%E0%AF%86%E0%AE%95%E0%AF%87%E0%AE%95%E0%AF%88%20%E0%AE%95%E0%AF%8A%E0%AE%95%E0%AF%8B%E0%AE%95%E0%AF%8C%20%7C%20%E0%AE%A4%E0%AE%A9%E0%AE%A4%E0%AF%81%20%E0%AE%9A%E0%AF%8A%E0%AE%A8%E0%AF%8D%E0%AE%A4%20%E0%AE%A8%E0%AE%BE%E0%AE%9F%E0%AF%81%20%E0%AE%89%E0%AE%9F%E0%AF%8D%E0%AE%AA%E0%AE%9F%20%E0%AE%8F%E0%AE%A4%E0%AF%87%E0%AE%A9%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%A8%E0%AE%BE%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%88%20%E0%AE%B5%E0%AE%BF%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%9A%E0%AF%8D%20%E0%AE%9A%E0%AF%86%E0%AE%B2%E0%AF%8D%E0%AE%B2%E0%AE%B5%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%A4%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%AE%E0%AE%A4%E0%AF%81%20%E0%AE%A8%E0%AE%BE%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%A4%E0%AF%8D%20%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AE%B5%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%92%E0%AE%B5%E0%AF%8D%E0%AE%B5%E0%AF%8A%E0%AE%B0%E0%AF%81%E0%AE%B5%E0%AE%B0%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%89%E0%AE%B0%E0%AE%BF%E0%AE%AE%E0%AF%88%E0%AE%AF%E0%AF%81%E0%AE%A3%E0%AF%8D%E0%AE%9F%E0%AF%81[int-first-letter] uses the text below; ::first-letter is set to show green.
-Use the code point deletion button to remove syllables one by one until you reach |. Test passes if the colouring always affects a base character plus all following combining characters.
+http://w3c.github.io/i18n-tests/exploratory/initials/int-first-letter?lang=ta&fontSize=36&width=380&text=%E0%AE%95%E0%AE%BF%E0%AE%95%E0%AF%80%E0%AE%95%E0%AF%81%E0%AE%95%E0%AF%82%E0%AE%95%E0%AE%BE%20%E0%AE%95%E0%AF%86%E0%AE%95%E0%AF%87%E0%AE%95%E0%AF%88%20%E0%AE%95%E0%AF%8A%E0%AE%95%E0%AF%8B%E0%AE%95%E0%AF%8C%20%7C%20%E0%AE%A4%E0%AE%A9%E0%AE%A4%E0%AF%81%20%E0%AE%9A%E0%AF%8A%E0%AE%A8%E0%AF%8D%E0%AE%A4%20%E0%AE%A8%E0%AE%BE%E0%AE%9F%E0%AF%81%20%E0%AE%89%E0%AE%9F%E0%AF%8D%E0%AE%AA%E0%AE%9F%20%E0%AE%8F%E0%AE%A4%E0%AF%87%E0%AE%A9%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%A8%E0%AE%BE%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%88%20%E0%AE%B5%E0%AE%BF%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%9A%E0%AF%8D%20%E0%AE%9A%E0%AF%86%E0%AE%B2%E0%AF%8D%E0%AE%B2%E0%AE%B5%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%A4%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%AE%E0%AE%A4%E0%AF%81%20%E0%AE%A8%E0%AE%BE%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%A4%E0%AF%8D%20%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AE%B5%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%92%E0%AE%B5%E0%AF%8D%E0%AE%B5%E0%AF%8A%E0%AE%B0%E0%AF%81%E0%AE%B5%E0%AE%B0%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%89%E0%AE%B0%E0%AE%BF%E0%AE%AE%E0%AF%88%E0%AE%AF%E0%AF%81%E0%AE%A3%E0%AF%8D%E0%AE%9F%E0%AF%81[int-first-letter]
 
-கிகீகுகூகா 
-கெகேகை 
-கொகோகௌ 
-| தனது சொந்த நாடு உட்பட ஏதேனும் நாட்டை விட்டுச் செல்லவும் தத்தமது நாட்டுக்குத் திரும்பவும் ஒவ்வொருவருக்கும் உரிமையுண்டு
+Remove syllables from the start of the string, one by one, until you reach |. Test passes if the colouring always affects a base character plus all following combining characters.
 
-* Firefox/72.0 ok
-* Saf ok
+* Firefox/72.0 ok. Doesn't highlight any initial beginning with a combining character.
+* Safari/605.1.15, Chrome/79.0.3945.117 ok. Highlights initial combining characters, too.
 
 
 
 #### ■ `::first-letter` selection will keep conjuncts together.
 
-http://w3c.github.io/i18n-tests/exploratory/initials/int-first-letter?lang=ta&fontSize=36&width=380&text=%E0%AE%B8%E0%AF%8D%E0%AE%B0%E0%AF%80%E0%AE%A8%E0%AE%95%E0%AE%B0%E0%AF%8D%20%E0%AE%B6%E0%AF%8D%E0%AE%B0%E0%AF%80%E0%AE%A8%E0%AE%95%E0%AE%B0%E0%AF%8D%20%E0%AE%95%E0%AF%8D%E0%AE%B7%20%7C%20%E0%AE%A4%E0%AE%A9%E0%AE%A4%E0%AF%81%20%E0%AE%9A%E0%AF%8A%E0%AE%A8%E0%AF%8D%E0%AE%A4%20%E0%AE%A8%E0%AE%BE%E0%AE%9F%E0%AF%81%20%E0%AE%89%E0%AE%9F%E0%AF%8D%E0%AE%AA%E0%AE%9F%20%E0%AE%8F%E0%AE%A4%E0%AF%87%E0%AE%A9%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%A8%E0%AE%BE%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%88%20%E0%AE%B5%E0%AE%BF%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%9A%E0%AF%8D%20%E0%AE%9A%E0%AF%86%E0%AE%B2%E0%AF%8D%E0%AE%B2%E0%AE%B5%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%A4%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%AE%E0%AE%A4%E0%AF%81%20%E0%AE%A8%E0%AE%BE%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%A4%E0%AF%8D%20%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AE%B5%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%92%E0%AE%B5%E0%AF%8D%E0%AE%B5%E0%AF%8A%E0%AE%B0%E0%AF%81%E0%AE%B5%E0%AE%B0%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%89%E0%AE%B0%E0%AE%BF%E0%AE%AE%E0%AF%88%E0%AE%AF%E0%AF%81%E0%AE%A3%E0%AF%8D%E0%AE%9F%E0%AF%81[int-first-letter] uses the text below; ::first-letter is set to produce green.
-Use the code point deletion button to bring each word to the start of the box until you reach |. Test passes if the colouring always affects the whole conjunct.
+http://w3c.github.io/i18n-tests/exploratory/initials/int-first-letter?lang=ta&fontSize=36&width=380&text=%E0%AE%B8%E0%AF%8D%E0%AE%B0%E0%AF%80%E0%AE%A8%E0%AE%95%E0%AE%B0%E0%AF%8D%20%E0%AE%B6%E0%AF%8D%E0%AE%B0%E0%AF%80%E0%AE%A8%E0%AE%95%E0%AE%B0%E0%AF%8D%20%E0%AE%95%E0%AF%8D%E0%AE%B7%20%7C%20%E0%AE%A4%E0%AE%A9%E0%AE%A4%E0%AF%81%20%E0%AE%9A%E0%AF%8A%E0%AE%A8%E0%AF%8D%E0%AE%A4%20%E0%AE%A8%E0%AE%BE%E0%AE%9F%E0%AF%81%20%E0%AE%89%E0%AE%9F%E0%AF%8D%E0%AE%AA%E0%AE%9F%20%E0%AE%8F%E0%AE%A4%E0%AF%87%E0%AE%A9%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%A8%E0%AE%BE%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%88%20%E0%AE%B5%E0%AE%BF%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%9A%E0%AF%8D%20%E0%AE%9A%E0%AF%86%E0%AE%B2%E0%AF%8D%E0%AE%B2%E0%AE%B5%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%A4%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%AE%E0%AE%A4%E0%AF%81%20%E0%AE%A8%E0%AE%BE%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%A4%E0%AF%8D%20%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AE%B5%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%92%E0%AE%B5%E0%AF%8D%E0%AE%B5%E0%AF%8A%E0%AE%B0%E0%AF%81%E0%AE%B5%E0%AE%B0%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%89%E0%AE%B0%E0%AE%BF%E0%AE%AE%E0%AF%88%E0%AE%AF%E0%AF%81%E0%AE%A3%E0%AF%8D%E0%AE%9F%E0%AF%81[int-first-letter] 
 
-ஸ்ரீநகர் 
-ஶ்ரீநகர்
-க்ஷ 
-| தனது சொந்த நாடு உட்பட ஏதேனும் நாட்டை விட்டுச் செல்லவும் தத்தமது நாட்டுக்குத் திரும்பவும் ஒவ்வொருவருக்கும் உரிமையுண்டு.
+Remove each word at the start of the box until you reach |. Test passes if the colouring always affects the whole conjunct.
  
 * Firefox/72.0 ok
+* Safari/605.1.15, Chrome/79.0.3945.117 fails.  Highlights only initial consonant+pulli.
 
 
 
