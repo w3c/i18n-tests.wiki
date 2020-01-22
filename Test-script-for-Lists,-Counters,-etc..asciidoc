@@ -66,7 +66,7 @@ Test passes if the correct counters are used, and if the suffix is the fullwidth
 
 ### Other useful styles
 
-#### ■ Using the custom counter-styles definitions, dotted- and circled-decimal styles are supported.
+#### ■ Using the custom counter-styles definitions, dotted- and circled-decimal styles are supported. Check for both horizontal and vertical text.
 
 http://w3c.github.io/i18n-tests/exploratory/lists/int-lists?text=%3Col%3E%3Cli%3Eone%3C%2Fli%3E%3Cli%3Etwo%3C%2Fli%3E%3Cli%3Ethree%3C%2Fli%3E%3C%2Fol%3E%0A&custom=%40counter-style%20circled-decimal%7Bsystem%3A%20fixed%200%3Bsymbols%3A%20'%E2%93%AA'%20'%E2%91%A0'%20'%E2%91%A1'%20'%E2%91%A2'%20'%E2%91%A3'%20'%E2%91%A4'%20'%E2%91%A5'%20'%E2%91%A6'%20'%E2%91%A7'%20'%E2%91%A8'%20'%E2%91%A9'%20'%E2%91%AA'%20'%E2%91%AB'%20'%E2%91%AC'%20'%E2%91%AD'%20'%E2%91%AE'%20'%E2%91%AF'%20'%E2%91%B0'%20'%E2%91%B1'%20'%E2%91%B2'%20'%E2%91%B3'%20'%E3%89%91'%20'%E3%89%92'%20'%E3%89%93'%20'%E3%89%94'%20'%E3%89%95'%20'%E3%89%96'%20'%E3%89%97'%20'%E3%89%98'%20'%E3%89%99'%20'%E3%89%9A'%20'%E3%89%9B'%20'%E3%89%9C'%20'%E3%89%9D'%20'%E3%89%9E'%20'%E3%89%9F'%20'%E3%8A%B1'%20'%E3%8A%B2'%20'%E3%8A%B3'%20'%E3%8A%B4'%20'%E3%8A%B5'%20'%E3%8A%B6'%20'%E3%8A%B7'%20'%E3%8A%B8'%20'%E3%8A%B9'%20'%E3%8A%BA'%20'%E3%8A%BB'%20'%E3%8A%BC'%20'%E3%8A%BD'%20'%E3%8A%BE'%20'%E3%8A%BF'%3Bsuffix%3A%20'%20'%3B%7D%0A&lang=ja&fontSize=36&height=250&listStyleType=circled-decimal&color=blue&textCombineUpright=all&writingMode=horizontal-tb[int-lists,listStyleType:circled-decimal]
 
