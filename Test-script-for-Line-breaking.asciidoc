@@ -193,6 +193,40 @@ http://w3c.github.io/i18n-tests/exploratory/line_breaking/int-line-break?lang=ta
 
 
 
+## Thai
+
+
+### Default line-breaking
+
+
+#### ■ Text breaks onto the next line between words using word boundary heuristics.
+
+http://w3c.github.io/i18n-tests/exploratory/line_breaking/int-line-break?lang=th&fontSize=36&width=783&lineBreak=auto&wordBreak=normal&text=%E0%B8%97%E0%B8%B8%E0%B8%81%E0%B8%84%E0%B8%99%E0%B9%80%E0%B8%AA%E0%B8%A1%E0%B8%AD%E0%B8%81%E0%B8%B1%E0%B8%99%E0%B8%95%E0%B8%B2%E0%B8%A1%E0%B8%81%E0%B8%8F%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A1%E0%B8%B5%E0%B8%AA%E0%B8%B4%E0%B8%97%E0%B8%98%E0%B8%B4%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%88%E0%B8%B0%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%84%E0%B8%B8%E0%B9%89%E0%B8%A1%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%87%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%81%E0%B8%8F%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%97%E0%B9%88%E0%B8%B2%E0%B8%97%E0%B8%B5%E0%B8%A2%E0%B8%A1%E0%B8%81%E0%B8%B1%E0%B8%99[int-line-break, line-break:auto]
+
+Reduce the width of the box to wrap  text to the next line. Test passes if long sequences of characters without spaces wrap at word boundaries.
+
+* Firefox/72.0: ✓
+* Safari/605.1.15: ✓
+* Chrome/79.0.3945.117: ✓
+
+
+
+#### ■ Maiyamok doesn't wrap to a new line, even if separated from the previous word by a space.
+
+http://w3c.github.io/i18n-tests/exploratory/line_breaking/int-line-break?lang=th&fontSize=36&width=732&lineBreak=auto&wordBreak=normal&text=%E0%B9%82%E0%B8%94%E0%B8%A2%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%A8%E0%B8%88%E0%B8%B2%E0%B8%81%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%81%E0%B8%9B%E0%B8%8F%E0%B8%B4%E0%B8%9A%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B9%83%E0%B8%94%20%E0%B9%86%20%E0%B8%97%E0%B8%B8%E0%B8%81%E0%B8%84%E0%B8%99%E0%B8%A1%E0%B8%B5%E0%B9%83%E0%B8%94%E0%B9%86%20[int-line-break, line-break:auto]
+
+Reduce the width of the box to wrap  text to the next line. Test passes if it is not possible to wrap either of the two ๆ characters to the beginning of the second line.
+
+* Firefox/72.0: ✓✘. When there is no space between a word and ๆ, it wraps with the word. But it wraps on its own if there is a space before it.
+* Safari/605.1.15: ✓✘. Same as Firefox.
+* Chrome/79.0.3945.117: ✓✘. Same as Firefox.
+
+
+
+
+
+
+
 ## Tibetan
 
 
