@@ -1,0 +1,18 @@
+:toc:
+
+
+## Dutch
+
+### Embedded quotations
+
+#### ■ Dutch quotation marks follow CLDR when the language is declared on the root tag.
+
+https://w3c.github.io/i18n-tests/exploratory/vanilla/?text=%3Cp%3Eeen%20%3Cq%3Etwee%20%3Cq%3Edrie%3C%2Fq%3E%3C%2Fq%3E%3C%2Fp%3E%0A%3Cp%3Eeen%20%26%23x2018%3Btwee%20%26%23x201C%3Bdrie%26%23x201D%3B%26%23x2019%3B%3C%2Fp%3E&lang=nl&fontSize=52&width=479&height=263[vanilla, ‘twee “drie”’]
+
+Test passes if the quotation marks on the top line match those on the bottom.
+
+* Firefox/72.0 ✓
+* Safari/605.1.15 ✘. The quote marks appear in the opposite order, ie. double then single.
+* Chrome/79.0.3945.130 ✘ Same as Safari.
+
+
