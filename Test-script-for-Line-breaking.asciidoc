@@ -211,7 +211,7 @@ Reduce the width of the box to wrap  text to the next line. Test passes if long 
 
 
 
-#### ■ Maiyamok doesn't wrap to a new line, even if separated from the previous word by a space.
+#### ■ Maiyamok doesn't wrap to a new line alone, even if separated from the previous word by a space.
 
 http://w3c.github.io/i18n-tests/exploratory/line_breaking/int-line-break?lang=th&fontSize=36&width=732&lineBreak=auto&wordBreak=normal&text=%E0%B9%82%E0%B8%94%E0%B8%A2%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%A8%E0%B8%88%E0%B8%B2%E0%B8%81%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%81%E0%B8%9B%E0%B8%8F%E0%B8%B4%E0%B8%9A%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B9%83%E0%B8%94%20%E0%B9%86%20%E0%B8%97%E0%B8%B8%E0%B8%81%E0%B8%84%E0%B8%99%E0%B8%A1%E0%B8%B5%E0%B9%83%E0%B8%94%E0%B9%86%20[int-line-break, line-break:auto]
 
