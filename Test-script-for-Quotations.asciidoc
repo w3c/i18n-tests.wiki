@@ -31,3 +31,18 @@ Test passes if the quotation marks on the top line match those on the bottom.
 * Chrome/79.0.3945.130 ✘ Same as Safari.
 
 
+## Hungarian
+
+### The q element
+
+#### ■ Hungarian quotation marks follow CLDR when the language is declared on the root tag.
+
+https://w3c.github.io/i18n-tests/exploratory/vanilla/?text=%3Cp%3Eegy%20%3Cq%3Ekett%C5%91%20%3Cq%3Eh%C3%A1rom%3C%2Fq%3E%3C%2Fq%3E%3C%2Fp%3E%0A%3Cp%3Eegy%20%E2%80%9Ekett%C5%91%20%C2%BBh%C3%A1rom%C2%AB%E2%80%9D%3C%2Fp%3E&lang=nl&fontSize=52&width=539&height=263[vanilla, „kettő »három«”]
+
+Test passes if the quotation marks on the top line match those on the bottom.
+
+* Firefox/72.0 ✘  Uses standard quote marks.
+* Safari/605.1.15 ✘  Uses standard quote marks.
+* Chrome/79.0.3945.130 ✘  Uses standard quote marks.
+
+
