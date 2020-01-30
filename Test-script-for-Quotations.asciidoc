@@ -1,6 +1,21 @@
 :toc:
 
 
+## Amharic
+
+### The q element
+
+#### ■ Amharic quotation marks follow CLDR when the language is declared on the root tag.
+
+https://w3c.github.io/i18n-tests/exploratory/vanilla/?text=%3Cdiv%3E%E1%8A%A0%E1%8A%95%E1%8B%B5%20%3Cq%3E%E1%88%81%E1%88%88%E1%89%B5%20%3Cq%3E%E1%88%A6%E1%88%B5%E1%89%B5%3C%2Fq%3E%3C%2Fq%3E%3C%2Fdiv%3E%0A%3Cdiv%3E%E1%8A%A0%E1%8A%95%E1%8B%B5%20%26%23x00ab%3B%E1%88%81%E1%88%88%E1%89%B5%20%26%23x2039%3B%E1%88%A6%E1%88%B5%E1%89%B5%26%23x203a%3B%26%23x00bb%3B%3C%2Fdiv%3E&lang=am&fontSize=52&width=563&height=174[vanilla, «ሁለት ‹ሦስት›»]
+
+Test passes if the quotation marks on the top line match those on the bottom.
+
+* Firefox/72.0 ✘  Produces quotation marks.
+* Safari/605.1.15 ✓
+* Chrome/79.0.3945.130 ✓
+
+
 ## Dutch
 
 ### The q element
