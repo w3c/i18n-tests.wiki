@@ -41,8 +41,8 @@ https://w3c.github.io/i18n-tests/exploratory/vanilla/?text=%3Cp%3Eegy%20%3Cq%3Ek
 
 Test passes if the quotation marks on the top line match those on the bottom.
 
-* Firefox/72.0 ✘  Uses standard quote marks.
-* Safari/605.1.15 ✘  Uses standard quote marks.
-* Chrome/79.0.3945.130 ✘  Uses standard quote marks.
+* Firefox/72.0 ✓
+* Safari/605.1.15 ✓
+* Chrome/79.0.3945.130 ✓
 
 
