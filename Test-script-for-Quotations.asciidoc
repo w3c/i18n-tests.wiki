@@ -1,6 +1,21 @@
 :toc:
 
 
+## General
+
+### The q element
+
+#### ■ When an embedded quote is in a different language, the quotation marks should be those of the main body, even if the language of the quote is declared using a lang attribute.
+
+https://w3c.github.io/i18n-tests/exploratory/vanilla/?text=%3Cdiv%3Eone%20%3Cq%20lang%3D%22en%22%3Etwo%20%3Cq%3Ethree%3C%2Fq%3E%3C%2Fq%3E%3C%2Fdiv%3E%0A%3Cdiv%3Eone%20%3Cq%3Etwo%20%3Cq%3Ethree%3C%2Fq%3E%3C%2Fq%3E%3C%2Fdiv%3E&lang=ja&fontSize=37&width=455&height=133[vanilla]
+
+Test passes if all the quotation marks use Japanese corner brackets.
+
+* Firefox/72.0 ✘   If a lang attribute is used, the quotation marks are those associated with the quotation rather than those associated with the surrounding text.
+* Safari/605.1.15 ✘ same
+* Chrome/79.0.3945.130 ✘ same
+
+
 ## Amharic
 
 ### The q element
