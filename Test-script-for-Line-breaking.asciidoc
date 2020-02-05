@@ -25,9 +25,9 @@ https://w3c.github.io/i18n-tests/exploratory/line_breaking/int-line-break?lang=a
 
 Reduce the width of the box slowly to wrap characters, one-by-one to the next line (stop before |). Test passes if the above characters cannot be wrapping alone to the next line.
 
-* Firefox/72.0: ok
-* Safari/605.1.15: ok
-* Chrome/79.0.3945.117: ok
+* Firefox/72.0: ✓
+* Safari/605.1.15: ✓
+* Chrome/79.0.3945.117: ✓
 
 
 
