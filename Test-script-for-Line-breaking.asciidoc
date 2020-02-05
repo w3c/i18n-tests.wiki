@@ -19,9 +19,9 @@ Reduce the width of the box to wrap words, one-by-one to the next line.
 
 #### ■ The following characters will not wrap alone to the next line: ? ! ¡ ።) ] } / % – ” › » ፡ ፣ ፤ ፥ ፦.
 
-https://w3c.github.io/i18n-tests/exploratory/line_breaking/int-line-break?lang=am&fontSize=36&width=812&lineBreak=auto&wordBreak=normal&text=%E1%8A%A0%E1%8C%88%E1%88%AD%E1%8D%A1%E1%88%86%E1%8A%90%20%E1%8A%A8%E1%88%AB%E1%88%B1%7C%20%E1%88%B1%3F%20%E1%88%B1!%20%E1%88%B1%C2%A1%20%E1%88%B1)%20%E1%88%B1%5D%20%E1%88%B1%7D%20%E1%88%B1%2F%20%E1%88%B1%25%20%E1%88%B1%E2%80%93%20%E1%88%B1%E2%80%9D%20[int-line-break, line-break:auto]
+https://w3c.github.io/i18n-tests/exploratory/line_breaking/int-line-break?lang=am&fontSize=36&width=812&lineBreak=auto&wordBreak=normal&text=%E1%8A%A0%E1%8C%88%E1%88%AD%E1%8D%A1%E1%88%86%E1%8A%90%20%E1%8A%A8%E1%88%AB%E1%88%B1%7C%20%E1%88%B1%3F%20%E1%88%B1!%20%E1%88%B1%C2%A1%20%E1%88%B1)%20%E1%88%B1%5D%20%E1%88%B1%7D%20%E1%88%B1%2F%20%E1%88%B1%25%20%E1%88%B1%E2%80%93%20%E1%88%B1%E2%80%9D%20[int-line-break, general punctuation]
 
-https://w3c.github.io/i18n-tests/exploratory/line_breaking/int-line-break?lang=am&fontSize=36&width=812&lineBreak=auto&wordBreak=normal&text=%E1%8A%A0%E1%8C%88%E1%88%AD%E1%8D%A1%E1%88%86%E1%8A%90%20%E1%8A%A8%E1%88%AB%E1%88%B1%7C%20%E1%88%B1%E1%8D%A2%20%E1%88%B1%E2%80%BA%20%E1%88%B1%C2%BB%20%E1%88%B1%E1%8D%A1%20%E1%88%B1%E1%8D%A3%20%E1%88%B1%E1%8D%A4%20%E1%88%B1%E1%8D%A5%20%E1%88%B1%E1%8D%A6[int-line-break, line-break:auto]
+https://w3c.github.io/i18n-tests/exploratory/line_breaking/int-line-break?lang=am&fontSize=36&width=812&lineBreak=auto&wordBreak=normal&text=%E1%8A%A0%E1%8C%88%E1%88%AD%E1%8D%A1%E1%88%86%E1%8A%90%20%E1%8A%A8%E1%88%AB%E1%88%B1%7C%20%E1%88%B1%E1%8D%A2%20%E1%88%B1%E2%80%BA%20%E1%88%B1%C2%BB%20%E1%88%B1%E1%8D%A1%20%E1%88%B1%E1%8D%A3%20%E1%88%B1%E1%8D%A4%20%E1%88%B1%E1%8D%A5%20%E1%88%B1%E1%8D%A6[int-line-break, ethiopic punctuation & quotes]
 
 Reduce the width of the box slowly to wrap characters, one-by-one to the next line (stop before |). Test passes if the above characters cannot be wrapping alone to the next line.
 
