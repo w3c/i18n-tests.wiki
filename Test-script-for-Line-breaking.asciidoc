@@ -15,6 +15,17 @@ Reduce the width of the box to wrap words, one-by-one to the next line.
 * Chrome/79.0.3945.117: ✓
 
 
+#### ■ The word separator does not wrap to the beginning of a line, even there is a space between it and the previous word.
+
+https://w3c.github.io/i18n-tests/exploratory/line_breaking/int-line-break?lang=am&fontSize=36&width=857&lineBreak=auto&wordBreak=normal&text=%E1%8A%A5%E1%8B%AB%E1%8A%95%E1%8B%B3%E1%8A%95%E1%8B%B1%20%E1%8D%A1%20%E1%88%B0%E1%8B%8D%20%E1%8D%A1%20%E1%8A%A8%E1%88%9B%E1%8A%95%E1%8A%9B%E1%8B%8D%E1%88%9D%20%E1%8D%A1%20%E1%8A%A0%E1%8C%88%E1%88%AD%20%E1%8D%A1%20%E1%88%86%E1%8A%90%20%E1%8D%A1%20%E1%8A%A8%E1%88%AB%E1%88%B1%20%E1%8D%A1[int-line-break, line-break:auto]
+
+Reduce the width of the box to wrap words, one-by-one to the next line.
+
+* Firefox/72.0: ✓
+* Safari/605.1.15: ✘
+* Chrome/79.0.3945.117: ✘
+
+
 
 
 #### ■ The following characters will not wrap alone to the next line: ? ! ¡ ።) ] } / % – ” › » ፡ ፣ ፤ ፥ ፦.
