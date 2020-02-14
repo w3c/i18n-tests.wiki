@@ -1,12 +1,12 @@
 Available test result summary pages are:
 
-* [Grapheme word segmentation & selection](https://github.com/w3c/i18n-tests/results/int-grapheme-word-segmentation)
-* [Line breaking & hyphenation](https://github.com/w3c/i18n-tests/results/int-line-breaking)
-* [Lists, counters, etc](https://github.com/w3c/i18n-tests/results/int-lists-counters-etc)
-* [Quotations](https://github.com/w3c/i18n-tests/results/int-quotations)
-* [Styling initials](https://github.com/w3c/i18n-tests/results/int-styling-initials.html)
-* [Text alignment & justification](https://github.com/w3c/i18n-tests/results/int-text-alignment-justification)
-* [Vertical text](https://github.com/w3c/i18n-tests/results/int-vertical-text)
+* [Grapheme word segmentation & selection](https://w3c.github.io/i18n-tests/results/int-grapheme-word-segmentation)
+* [Line breaking & hyphenation](https://w3c.github.io/i18n-tests/results/int-line-breaking)
+* [Lists, counters, etc](https://w3c.github.io/i18n-tests/results/int-lists-counters-etc)
+* [Quotations](https://w3c.github.io/i18n-tests/results/int-quotations)
+* [Styling initials](https://w3c.github.io/i18n-tests/results/int-styling-initials.html)
+* [Text alignment & justification](https://w3c.github.io/i18n-tests/results/int-text-alignment-justification)
+* [Vertical text](https://w3c.github.io/i18n-tests/results/int-vertical-text)
 
 The following tests are available.
 
