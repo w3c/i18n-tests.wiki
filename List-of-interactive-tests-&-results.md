@@ -19,6 +19,7 @@ The following tests are available.
 * [Initial-letter](https://w3c.github.io/i18n-tests/exploratory/initials/int-initial-letters)
 * [Text alignment & justification](https://w3c.github.io/i18n-tests/exploratory/justification/int-text-justify)
 * [Vertical text](https://w3c.github.io/i18n-tests/exploratory/vertical_text/int-vertical-text)
+* [Ruby](https://w3c.github.io/i18n-tests/exploratory/inline_notes/int-ruby)
 
 Repositories:
 
