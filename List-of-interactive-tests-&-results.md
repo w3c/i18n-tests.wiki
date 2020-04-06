@@ -2,6 +2,7 @@ Available test result summary pages are:
 
 * [Vertical text](https://w3c.github.io/i18n-tests/results/int-vertical-text)
 * [Fonts](https://w3c.github.io/i18n-tests/results/int-fonts.html)
+* [Cursive text](https://w3c.github.io/i18n-tests/results/int-cursive)
 * [Grapheme word segmentation & selection](https://w3c.github.io/i18n-tests/results/int-grapheme-word-segmentation)
 * [Quotations](https://w3c.github.io/i18n-tests/results/int-quotations)
 * [Inline notes & annotations](https://w3c.github.io/i18n-tests/results/int-inline-notes-annotations)
