@@ -11,9 +11,10 @@ Available test result summary pages are:
 * [Lists, counters, etc](https://w3c.github.io/i18n-tests/results/int-lists-counters-etc)
 * [Styling initials](https://w3c.github.io/i18n-tests/results/int-styling-initials.html)
 
-The following test pages are available.
+The following test rigs are available.
 
 * [Vanilla](https://w3c.github.io/i18n-tests/exploratory/vanilla) (can be used for many simple tests)
+* [Text decoration](https://w3c.github.io/i18n-tests/exploratory/text_decoration/int-text-decor.html)
 * [Hyphens](https://w3c.github.io/i18n-tests/exploratory/hyphenation/int-hyphens)
 * [Line-break & word-break](https://w3c.github.io/i18n-tests/exploratory/line_breaking/int-line-break)
 * [Lists](https://w3c.github.io/i18n-tests/exploratory/lists/int-lists)
