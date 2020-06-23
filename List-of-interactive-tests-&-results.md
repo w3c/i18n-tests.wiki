@@ -30,4 +30,4 @@ Repositories:
 * [Lines & paragraphs](https://github.com/w3c/line_paragraph_tests/issues)
 
 
-See [Using the interactive exploratory tests](https://github.com/w3c/i18n-activity/wiki/Using-the-interactive-exploratory-tests).
+See [Using the interactive exploratory tests](https://github.com/w3c/i18n-tests/wiki/Using-the-interactive-exploratory-tests).
