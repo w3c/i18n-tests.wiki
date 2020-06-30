@@ -23,6 +23,7 @@ The test rigs allow you to set up tests yourself and produce a URL to reproduce 
 
 * [Vanilla](https://w3c.github.io/i18n-tests/exploratory/vanilla) (can be used for many simple tests)
 * [Text decoration](https://w3c.github.io/i18n-tests/exploratory/text_decoration/int-text-decor.html)
+* [Text emphasis](https://w3c.github.io/i18n-tests/exploratory/text_decoration/int-text-emphasis.html)
 * [Hyphens](https://w3c.github.io/i18n-tests/exploratory/hyphenation/int-hyphens)
 * [Line-break & word-break](https://w3c.github.io/i18n-tests/exploratory/line_breaking/int-line-break)
 * [Lists](https://w3c.github.io/i18n-tests/exploratory/lists/int-lists)
