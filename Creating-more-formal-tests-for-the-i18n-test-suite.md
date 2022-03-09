@@ -64,10 +64,11 @@ Every file should contain the following, worded as concisely as possible (withou
 - a `meta name="assert" id="assert"` element. If this is an exploratory test (ie. not testing a documented spec feature) the assertion should begin with `[exploratory]`.
 - a `link rel="help"` element
 - a `link rel="author"` element
+- `<script src="../../fonts/metadata_code.js"></script>`, to copy metadata to the explanatory section (removed during port to WPT repo)
 - `<link rel="stylesheet" href="../../fonts/metadata_styles.css"/>`, to set styles for incidental information (removed during port to WPT repo)
 - a `div` at the start of the body that gives instructions on how to tell if the test passes/fails
 - the test itself
-- an `info` section that grabs the assertion and describes how the test works
+- an `info` section that grabs the assertion and describes how the test works. This is collapsed by default.
 
 All test files should test a single, specific thing. If you want to test multiple aspects of an issue, create multiple test files.
 
@@ -80,8 +81,9 @@ The example test above shows a 'skip directive'. These are control tests.  In th
 
 At the bottom of the test is an info div. The first paragraph captures the assertion and displays it. There should be no need to change that paragraph.
 
-After the paragraph is a list.  The first item in the list should briefly describe how the test works.  If there is a skip directive, there should be a list item describing its relevance.  Other list items may be needed to indicate other relevant information. 
+After the paragraph is a list.  The first item in the list should briefly describe how the test works.  If there is a skip directive, there should be a list item describing its relevance.  Other list items may be needed to indicate other relevant information.
 
+The element with id 'helpLinks' is a placeholder for the help metadata to be automatically added to the explanatory information. There is no need to edit this element.
 
 #### The title
 The title element is used in the test suite to help people spot a particular test at a glance. Ideally, every title should be unique to its test, and give an idea of what the test is about and how it differs from others. Conventionally, i18n tests use all lowercase.
