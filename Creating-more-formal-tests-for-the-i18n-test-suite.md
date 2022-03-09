@@ -46,10 +46,11 @@ Test passes if there are no pink lines between joined characters.
 <ul class="notes">
 <li><code>text-shadow</code> is set to <code>-6px 4px 2px pink</code>.</li>
 <li>The 'skip' directive checks that <code>text-shadow</code> is supported. If it is not supported, the test is invalid.</li>
-<li id="helpLinks"></li>
 </ul>
+<p id="helpLinks"></p>
 </details>
 </div>
+<script>addToInfo()</script>
 </body>
 </html>
 ```
