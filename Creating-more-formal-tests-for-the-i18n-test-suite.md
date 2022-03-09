@@ -15,8 +15,9 @@ Here is an example of a typical, short test file. [See the live test in the test
 <meta name="assert" id="assert" content="[exploratory] text-shadow on cursive Arabic text doesn't break the joins">
 <link rel="help" href="https://drafts.csswg.org/css-text-decor-3/#text-shadow-property">
 <link rel="author" title="r12a" href="mailto:r12a@w3.org">
+<script src="../../fonts/metadata_code.js"></script>
 <link rel="stylesheet" href="../../fonts/metadata_styles.css"/>
-<style>
+<style>/* not part of the test */
 @font-face {
 font-family: 'webfont';
 src: url('../../fonts/noto/NotoNaskhArabic-regular.woff2') format('woff2');
@@ -24,8 +25,9 @@ font-weight: normal;
 font-style: normal;
 }
 .test { font-family: webfont; margin: .5em 5%; font-size: 8em; }
-/* the CSS above is not part of the test */
+</style>
 
+<style>/* part of the test */
 #test { text-shadow: -6px 4px 2px pink; }
 </style>
 </head>
@@ -38,11 +40,15 @@ Test passes if there are no pink lines between joined characters.
 <div class="test" id="test" lang="ar">نشاط التدويل</div>
 
 <div id="info">
-<p id="assertion"></p><script>document.getElementById('assertion').textContent='Assertion: '+document.getElementById('assert').content</script>
+<details>
+<summary>Show notes</summary>
+<p id="assertion"></p>
 <ul class="notes">
 <li><code>text-shadow</code> is set to <code>-6px 4px 2px pink</code>.</li>
 <li>The 'skip' directive checks that <code>text-shadow</code> is supported. If it is not supported, the test is invalid.</li>
+<li id="helpLinks"></li>
 </ul>
+</details>
 </div>
 </body>
 </html>
