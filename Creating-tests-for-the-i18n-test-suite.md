@@ -6,7 +6,7 @@ Basically, the test format we use conforms to that of the WPT documentation, and
 
 Here is an example of a typical, short test file. [See the live test in the test harness.](http://w3c.github.io/i18n-tests/run?base=.&batch=cursive&test=css-text-decor/text-shadow-property/cursive-text-shadow-001.html)
 
-```
+```html
 <!DOCTYPE html>
 <html lang="en" >
 <head>
@@ -141,7 +141,7 @@ This section provides some bits of code that may be useful.
 Some special fonts are available for tests, including monospaced fonts. If you need to use them, check with the W3C staff.
 
 It is often useful to use a webfont, either to avoid spatial variation across devices, or sometimes just to ensure that the person running a test can see all the characters. We typically use webfonts derived from Google's Noto fonts.  Here is an example of some code you would put at the start of your `style` element for that:
-```
+```css
 @font-face {
 font-family: 'webfont';
 src: url('../../../fonts/noto/NotoSerifDevanagari-regular.woff2') format('woff');
@@ -153,11 +153,11 @@ font-style: normal;
 
 #### Allowing the user to change the font
 In some cases, it is useful to change the font used in the test, especially for exploratory tests. Here is some code you can use for that.
-```
+```html
 <p>Change the font to <input id="fontFamily" type="text" onChange="setFont(this.value)"/></p>
 ```
 If you think it's useful to provide a list of fonts, you could use the following code:
-```
+```html
 <div class="control">Change the font: 
 <select onchange="document.getElementById('test').style.fontFamily = this.value; return false;">
 <option value="0">Select...</option>
@@ -175,13 +175,13 @@ If you think it's useful to provide a list of fonts, you could use the following
 
 #### Changing the font size
 To allow the person viewing the test to increase/decrease the font size, you could use the following code. Note that you should only do this where there is some need (typically in exploratory tests only).
-```
+```html
 <p>Set font size&nbsp;<input id="fontSize" min="10" max="120" step="1" value="36" oninput="document.getElementById('sizeOfFont').textContent = this.value; tests = document.querySelectorAll('.test'); for (let i=0;i<tests.length;i++) { tests[i].style.fontSize = this.value+'px';}" style="width:40%; margin-left: 5%;" type="range"/> <span id="sizeOfFont" style="font-size:80%;">36</span>px</p>
 ```
 
 #### Overlaying test and reference text
 This is an example of a test that writes the text of the test over the reference text (relevant lines are marked with an initial *). The latter is coloured red, so that any differences show through.  Particularly where there are several things to check (such as in text transform tests), this makes it much easier for people to see the differences, however, as noted above, these tests will need to be changed before porting to the WPT repository.
-```
+```html
 <!DOCTYPE html>
 <html  lang="en" >
 <head>
@@ -221,7 +221,7 @@ span { display: inline-block; min-width: 2em; }
 
 #### Changing the width of the test bounding box
 In some cases (eg. when exploring line breaking behaviour) it can be useful to allow the person reading the page to expand or shrink the width of the box containing the test data.  Here is some code you could use for that.
-```
+```html
 <div id="advice"> Use the slider to adjust the width of the box.<br/>
 <input id="fontSizeSlider" min="10" max="90" step=".25" value="90" oninput="document.getElementById('sizeIndicator').textContent = Math.floor(window.innerWidth/100*this.value); tests = document.querySelectorAll('.test'); for (let i=0;i<tests.length;i++) { tests[i].style.width = this.value+'%';}" style="width:80%; margin-left: 5%;" type="range"> <span id="sizeIndicator" style="font-size:80%;">90</span>px</div>
 <script>document.getElementById('sizeIndicator').textContent = Math.floor(window.innerWidth/100*90)</script>
