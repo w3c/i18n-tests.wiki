@@ -54,7 +54,7 @@ Test passes if there are no pink lines between joined characters.
 <p id="links"></p>
 </details>
 </div>
-<script>addToInfo('../..')</script>
+<script>addToInfo()</script>
 </body>
 </html>
 ```
