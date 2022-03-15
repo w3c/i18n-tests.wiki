@@ -14,6 +14,8 @@ Here is an example of a typical, short test file. [See the live test in the test
 <title>arabic text-shadow</title>
 <meta name="assert" id="assert" content="[exploratory] text-shadow on cursive Arabic text doesn't break the joins">
 <link rel="help" href="https://drafts.csswg.org/css-text-decor-3/#text-shadow-property">
+<link rel="prev" href="../../results/text-shadow.html">
+<link rel="top" href="../../index.html#css3-text-decor">
 <link rel="author" title="r12a" href="mailto:r12a@w3.org">
 <script src="../../fonts/metadata_code.js"></script>
 <link rel="stylesheet" href="../../fonts/metadata_styles.css"/>
@@ -30,8 +32,10 @@ font-style: normal;
 <style>/* part of the test */
 #test { text-shadow: -6px 4px 2px pink; }
 </style>
+
 </head>
 <body>
+
 <div>
 <em>Skip if <span style="text-shadow: 2px 2px 2px grey;" id="control">this text</span> has no shadow.</em><br>
 Test passes if there are no pink lines between joined characters.
@@ -47,10 +51,10 @@ Test passes if there are no pink lines between joined characters.
 <li><code>text-shadow</code> is set to <code>-6px 4px 2px pink</code>.</li>
 <li>The 'skip' directive checks that <code>text-shadow</code> is supported. If it is not supported, the test is invalid.</li>
 </ul>
-<p id="helpLinks"></p>
+<p id="links"></p>
 </details>
 </div>
-<script>addToInfo()</script>
+<script>addToInfo('../..')</script>
 </body>
 </html>
 ```
