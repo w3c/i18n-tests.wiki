@@ -7,7 +7,7 @@ There are two types of test.
 
 These tests allow you to experiment and very quickly create, document, and record results for tests. They are particularly useful for tests which involve slightly different results across a number of languages, or for testing features that involve many permutations in the input data. They are also useful for simply exploring what might happen in certain situations.
 
-See [Using the interactive exploratory tests](https://github.com/w3c/i18n-tests/wiki/Using-the-interactive-exploratory-tests).
+See [Using the interactive exploratory tests](https://www.w3.org/International/i18n-drafts/pages/interactive_tests.html).
 
 
 ## More formal tests for the i18n test suite
