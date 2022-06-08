@@ -14,4 +14,4 @@ See [Using the interactive exploratory tests](https://github.com/w3c/i18n-tests/
 
 The Internationalization Working Group has created a large number of tests, accessed via a test framework, and provides results for those tests. To find tests and results, see the [test index page](https://www.w3.org/International/tests/). We port tests to the Web Platform Tests repository, where they are used by browser implementors.
 
-See [Creating more formal tests for the i18n test suite](https://github.com/w3c/i18n-tests/wiki/Creating-more-formal-tests-for-the-i18n-test-suite).
+See [Creating more formal tests for the i18n test suite](https://github.com/w3c/i18n-tests/#i18n-tests).
