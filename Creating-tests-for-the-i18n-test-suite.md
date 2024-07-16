@@ -236,4 +236,4 @@ That code will allow the user to simultaneously alter the width of all divs with
 This is done by the W3C staff person.  They will bundle up your tests, or add them to other bundles, add them to the test framework, and create a results page.
 
 ## Providing test results
-Anyone can submit results for a test, or set of tests.  Follow [the online instructions](https://w3c.github.io/i18n-tests/howto) while looking at a test, and then send the results to the W3C staff person.## 
+Anyone can submit results for a test, or set of tests.  Follow [the online instructions](https://w3c.github.io/i18n-tests/howto) while looking at a test, and then send the results to the W3C staff person.
